@@ -223,15 +223,18 @@ const DebenturesModel = (() => {
     const noGrafico = new Set(validos.map(p => p.ticker));
     const fora = filtro === 'todos' || !emissoes.length ? (num(d.excluidos) ? d.excluidos : 0)
       : filtrarSubsetor(emissoes, filtro).filter(e => e.indexador === 'IPCA+' && !noGrafico.has(e.ticker)).length;
-    return { pontos, subsetores, data: d.data || null,
+    // dataCurva: só quando a curva é de outro dia (a do dia da tela ainda não tinha saído), para o subtítulo avisar
+    return { pontos, subsetores, data: d.data || null, dataCurva: d.data_curva && d.data_curva !== d.data ? d.data_curva : null,
       nota: fora > 0 ? `${nf0.format(fora)} ${plural(fora, 'papel sem duration, taxa ou curva do dia ficou', 'papéis sem duration, taxa ou curva do dia ficaram')} de fora` : '' };
   }
-  // Fonte do gráfico: as telas das corretoras e a curva das NTN-B da ANBIMA do dia da tela, tudo tirado do bloco.
+  // Fonte do gráfico: as telas das corretoras e a curva das NTN-B da ANBIMA usada (a do dia da tela ou, enquanto ela não sai,
+  // a última publicada antes), tudo tirado do bloco.
   function fonteDispersao(bloco) {
     const d = bloco && bloco.dispersao;
     if (!d || !d.pontos) return DASH;
     const corr = fonteCurta(bloco, { corretoras: CORRETORAS, periodo: 'tela' });
-    return [corr !== DASH && corr, d.data && `ANBIMA, taxas indicativas das NTN-B de ${fmtData(d.data)}`].filter(Boolean).join('; ') || DASH;
+    const dia = d.data_curva || d.data;
+    return [corr !== DASH && corr, dia && `ANBIMA, taxas indicativas das NTN-B de ${fmtData(dia)}`].filter(Boolean).join('; ') || DASH;
   }
 
   // ---------- tabelas ----------

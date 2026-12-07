@@ -2344,7 +2344,11 @@ test('Debêntures: tabela de emissões ordenável, com "—" onde a fonte não t
   r = await linhas();
   const maior = Math.max(...b.emissoes.map(e => e.volume_emitido || 0));
   assert.equal(r[0][col('Papel')], b.emissoes.find(e => e.volume_emitido === maior).ticker);
-  assert.equal(r[r.length - 1][col('Volume emitido')], '—');
+  if (b.emissoes.some(e => e.volume_emitido == null)) assert.equal(r[r.length - 1][col('Volume emitido')], '—');
+  else {  // tela em que todos os papéis trazem volume (07/12/2026): o último é o de menor volume
+    const menor = Math.min(...b.emissoes.map(e => e.volume_emitido));
+    assert.ok(b.emissoes.filter(e => e.volume_emitido === menor).some(e => e.ticker === r[r.length - 1][col('Papel')]));
+  }
   await page.click('#deb-emissoes [data-sort="volume_emitido"]');
   assert.equal(await page.getAttribute('#deb-emissoes th[aria-sort]', 'aria-sort'), 'ascending');
   // CSV: o que está na tela, com cabeçalho (o filtro de subsetor tem teste próprio, abaixo)
@@ -2789,6 +2793,11 @@ test('Debêntures: dispersão spread × duration bate com o modelo (pontos, core
   assert.equal(fonte, `Fonte: ${await page.evaluate(() => DebenturesModel.fonteDispersao(window.INTEL.debentures))}`);
   assert.ok(fonte.includes(dataBr(b.dispersao.data)), fonte);
   assert.ok((await page.textContent('#card-d-dispersao .sub')).includes(dataBr(b.dispersao.data)));
+  // curva de outro dia (a do dia da tela ainda não tinha saído): o subtítulo e a fonte dizem qual
+  if (b.dispersao.data_curva && b.dispersao.data_curva !== b.dispersao.data) {
+    assert.ok((await page.textContent('#card-d-dispersao .sub')).includes(`com a curva das NTN-B de ${dataBr(b.dispersao.data_curva)}`));
+    assert.ok(fonte.includes(`NTN-B de ${dataBr(b.dispersao.data_curva)}`), fonte);
+  }
 });
 
 test('Debêntures: a dispersão tem o próprio filtro de subsetor, dentro do cartão, e não depende da tabela de emissões', async () => {

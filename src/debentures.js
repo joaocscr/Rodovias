@@ -134,10 +134,11 @@ const Debentures = (() => {
   function dispersaoCard() {
     const d = bloco.dispersao;
     if (!d || !Array.isArray(d.pontos)) return '';
+    const curva = DM.dispersao(bloco).dataCurva;
     return card('dispersao', 'Spread sobre a NTN-B × duration das debêntures de transporte',
-      `Cada ponto é uma debênture IPCA+ das telas das corretoras${d.data ? `, na tela de ${esc(DM.fmtData(d.data))}` : ''}. Passe o mouse sobre um ponto para ver o papel, o emissor e os números. Os botões de subsetor filtram só este gráfico`, { wide: true,
+      `Cada ponto é uma debênture IPCA+ das telas das corretoras${d.data ? `, na tela de ${esc(DM.fmtData(d.data))}` : ''}${curva ? `, com a curva das NTN-B de ${esc(DM.fmtData(curva))} (a ANBIMA ainda não tinha publicado a do dia da tela)` : ''}. Passe o mouse sobre um ponto para ver o papel, o emissor e os números. Os botões de subsetor filtram só este gráfico`, { wide: true,
         legend: `<div class="toolbar deb-filtros" id="deb-disp-barra">${chipsSubsetor('deb-disp')}</div><div id="deb-disp-legenda"></div>`,
-        note: 'Duration: prazo médio, em anos, dos pagamentos do papel, como a tela da corretora publica (não é a duration em dias úteis do IDA). Taxa: taxa indicativa da ANBIMA do papel. Spread: essa taxa menos a da NTN-B de mesmo vencimento, na curva indicativa da ANBIMA do dia da tela, em pontos percentuais (p.p.); o eixo vertical pode ir abaixo de zero.',
+        note: 'Duration: prazo médio, em anos, dos pagamentos do papel, como a tela da corretora publica (não é a duration em dias úteis do IDA). Taxa: taxa indicativa da ANBIMA do papel. Spread: essa taxa menos a da NTN-B de mesmo vencimento, na curva indicativa da ANBIMA do dia da tela (enquanto ela não sai, a última publicada até 7 dias antes, como diz o subtítulo), em pontos percentuais (p.p.); o eixo vertical pode ir abaixo de zero.',
         foot: '<div id="deb-disp-rodape"></div>', fonte: DM.fonteDispersao(bloco) });
   }
 

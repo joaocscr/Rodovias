@@ -1,6 +1,6 @@
 {
  "arquivos": 319,
- "bytes": 1974809529,
+ "bytes": 1975206287,
  "itens": [
   {
    "dominio": "agro",
@@ -1084,23 +1084,23 @@
    "dominio": "debentures",
    "descricao": "Planilha de debêntures das corretoras, fornecida ao projeto",
    "url": "",
-   "arquivo": "data/raw/debentures/Tela XP e BTG - Deb Isentas 16.11.xlsx",
-   "bytes": 248565,
-   "sha256": "1c1320ddf522b7fe2e00ec6eb217ad53973bfa6de533885fc767440fefb7a837",
+   "arquivo": "data/raw/debentures/Tela XP e BTG - Deb Isentas 07.12.xlsx",
+   "bytes": 263550,
+   "sha256": "de95143200317cafa110dea204f3b345e20a3453eef7b2eebbc40097beee7e03",
    "periodo": "",
    "licenca": "Dados de corretora, fornecidos ao projeto; uso restrito",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "debentures",
    "descricao": "Planilha de debêntures das corretoras, fornecida ao projeto",
    "url": "",
-   "arquivo": "data/raw/debentures/TradesDeMercado 01.10 - 13.11.xlsx",
-   "bytes": 759240,
-   "sha256": "810674e938eea3385317ae1b9269cceffa2c12fe24879ec5d8adf7fca174bdbe",
+   "arquivo": "data/raw/debentures/TradesDeMercado 01.10 - 04.12.xlsx",
+   "bytes": 1141013,
+   "sha256": "29f2b71203fceba62f13354a48dd865442d3f56ecdd0a5da93f021a0b3e8b9c5",
    "periodo": "",
    "licenca": "Dados de corretora, fornecidos ao projeto; uso restrito",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "debentures",
@@ -1365,7 +1365,7 @@
    "url": "https://www.debentures.com.br/exploreosnd/consultaadados/emissoesdedebentures/caracteristicas_e.asp?tip_deb=publicas&op_exc=False",
    "arquivo": "data/raw/debentures/publico/snd_caracteristicas.txt",
    "bytes": 2903572,
-   "sha256": "ada1558ad4562a9e9e874ddb387faea083a34650cd34ee027c2a2cae67a603c1",
+   "sha256": "9822a8ee91ca63cbeee79396984022802db65d9c73436e85bedab4cf24c417f2",
    "periodo": "",
    "licenca": "Consulta pública do SND (debentures.com.br, ANBIMA); a página não declara licença de reuso",
    "acesso": "2026-12-07",
