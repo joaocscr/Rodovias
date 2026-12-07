@@ -89,17 +89,6 @@
  },
  {
   "dominio": "ida",
-  "descricao": "ANBIMA, IDA: resultado diário dos quatro subíndices (dias baixados)",
-  "url": "https://www.anbima.com.br/informacoes/ida/IDA_down.asp",
-  "arquivo": "data/raw/ida/cache.json",
-  "bytes": 86949,
-  "sha256": "5dd7db21c3336b41c461df7acad2cf4b4b6dc61504667eededc53884cfac806c",
-  "periodo": "09/11/2026 a 16/11/2026",
-  "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
-  "acesso": "2026-11-17"
- },
- {
-  "dominio": "ida",
   "descricao": "ANBIMA, IDA: carteira teórica do IDA-DI em 16/11/2026",
   "url": "https://www.anbima.com.br/informacoes/ida/IDA_down.asp",
   "arquivo": "data/raw/ida/carteira_DI_2026-11-16.csv",
@@ -141,5 +130,60 @@
   "periodo": "16/11/2026",
   "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
   "acesso": "2026-11-17"
+ },
+ {
+  "dominio": "ida",
+  "descricao": "ANBIMA, IDA: resultado diário dos quatro subíndices (dias baixados)",
+  "url": "https://www.anbima.com.br/informacoes/ida/IDA_down.asp",
+  "arquivo": "data/raw/ida/cache.json",
+  "bytes": 86603,
+  "sha256": "8db6ab7024628a7c88f9574e91e0ff4847a7eb7224fc704cf50b750852835fca",
+  "periodo": "27/11/2026 a 04/12/2026",
+  "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+  "acesso": "2026-12-07"
+ },
+ {
+  "dominio": "ida",
+  "descricao": "ANBIMA, IDA: carteira teórica do IDA-DI em 04/12/2026",
+  "url": "https://www.anbima.com.br/informacoes/ida/IDA_down.asp",
+  "arquivo": "data/raw/ida/carteira_DI_2026-12-04.csv",
+  "bytes": 59769,
+  "sha256": "be24bf2d99cfb3cc092b7be48ce2780e5f8e4319b6634f975c288e0b4885c0b6",
+  "periodo": "04/12/2026",
+  "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+  "acesso": "2026-12-07"
+ },
+ {
+  "dominio": "ida",
+  "descricao": "ANBIMA, IDA: carteira teórica do IDA-Geral em 04/12/2026",
+  "url": "https://www.anbima.com.br/informacoes/ida/IDA_down.asp",
+  "arquivo": "data/raw/ida/carteira_GERAL_2026-12-04.csv",
+  "bytes": 132648,
+  "sha256": "5f3fbde8692bbe2dbf8dffb9f1ec5215027b801c523045f62bcaaa4ba14ae38d",
+  "periodo": "04/12/2026",
+  "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+  "acesso": "2026-12-07"
+ },
+ {
+  "dominio": "ida",
+  "descricao": "ANBIMA, IDA: carteira teórica do IDA-IPCA em 04/12/2026",
+  "url": "https://www.anbima.com.br/informacoes/ida/IDA_down.asp",
+  "arquivo": "data/raw/ida/carteira_IPCA_2026-12-04.csv",
+  "bytes": 71176,
+  "sha256": "dc7a81bda9751be7abbf1ea6082c2f6a233cb94337227b928293cad89d640875",
+  "periodo": "04/12/2026",
+  "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+  "acesso": "2026-12-07"
+ },
+ {
+  "dominio": "ida",
+  "descricao": "ANBIMA, IDA: carteira teórica do IDA-IPCA Infraestrutura em 04/12/2026",
+  "url": "https://www.anbima.com.br/informacoes/ida/IDA_down.asp",
+  "arquivo": "data/raw/ida/carteira_IPCA_INFRAESTRUTURA_2026-12-04.csv",
+  "bytes": 68931,
+  "sha256": "f7c9e5dab3e8c331b86735efb23c97c24cb668b839de27339d20d529ff24b22f",
+  "periodo": "04/12/2026",
+  "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+  "acesso": "2026-12-07"
  }
 ]
