@@ -36,7 +36,10 @@ terminar com uma lista curta e concreta do que depende do usuário.
    fixado: confira o valor novo na fonte e só então atualize o teste.
 7. **Commit, push e PR** no branch de trabalho, com o que mudou e o que ficou pendente na descrição.
 8. **Resposta ao usuário**, sempre nesta ordem:
-   - envie o `mapa-rodovias.html` atualizado na conversa;
+   - envie na conversa o painel **com a data no nome**: rode `python scripts/entregar.py`, que copia o
+     `mapa-rodovias.html` para `entregas/mapa-rodovias-AAAA-MM-DD.html` (data da entrega, horário de Brasília; a
+     segunda entrega do mesmo dia leva também a hora, `-HHhMM`), e envie o arquivo que ele indicar. Vale para toda
+     entrega do painel, inclusive rodada de um domínio só; nunca envie o `mapa-rodovias.html` sem data;
    - **Atualizado:** o que mudou (com datas dos dados);
    - **Não consegui atualizar:** o quê e por quê (site fora do ar, bloqueio de IP, etc.);
    - **Preciso de você:** cada arquivo que só ele pode fornecer, com onde salvar (pasta `Rodovias` do Drive) e a partir
