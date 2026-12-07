@@ -201,13 +201,13 @@ def test_qualidade_frete():
 
 def test_fretes(mm):
     fr = mm["fretes"]
-    assert fr["mes"] == "set/2026"   # boletim de out/2026
+    assert fr["mes"] == "out/2026"   # boletim de nov/2026
     assert fr["campos"] == ["origem", "uf_o", "destino", "uf_d", "km", "rs_t", "qualidade"]
     ok = [r for r in fr["linhas"] if r[4] and r[5] is not None]
     assert len(ok) >= 100
     assert all(r[6] in ("ok", "aprox", "km_suspeito", "aprox+km_suspeito") for r in fr["linhas"])
     sorriso_santos = [r for r in fr["linhas"] if r[0] == "Sorriso" and r[2] == "Santos"]
-    assert sorriso_santos and sorriso_santos[0][4] == 1961 and sorriso_santos[0][5] == 500.0   # boletim de out/2026, tabela 8
+    assert sorriso_santos and sorriso_santos[0][4] == 1961 and sorriso_santos[0][5] == 510.0   # boletim de nov/2026, tabela 8
     assert sorriso_santos[0][6] == "ok"
     # MS: as 17 rotas para os portos (PR, SP, RS) têm km 4 a 5 vezes menor que a distância real na fonte.
     ms = [r for r in fr["linhas"] if r[1] == "MS" and r[3] in ("PR", "SP", "RS")]
@@ -223,8 +223,10 @@ def test_fretes(mm):
         for nome, uf in ((r[0], r[1]), (r[2], r[3])):
             assert not multimodal.nome_colado(base(nome), uf, mun), (nome, uf)
 
-    # Só a qualidade muda: km e R$/t continuam os da fonte.
-    assert sum(1 for r in fr["linhas"] if "km_suspeito" in r[6]) == 22
+    # Só a qualidade muda: km e R$/t continuam os da fonte. Boletim de nov/2026: 17 de MS + 6 (Rio Verde → plataforma,
+    # Catalão → Araguari 78 km, Balsas → Balsas 50 km, Presidente Dutra → São Luís 224 km, Tasso Fragoso → São Luís
+    # 279 km, Primavera do Leste → Rondonópolis 129 km).
+    assert sum(1 for r in fr["linhas"] if "km_suspeito" in r[6]) == 23
 
 
 @pytest.mark.skipif(not (multimodal.boletim_local() and multimodal.boletim_local()["csv"].exists()),
@@ -272,6 +274,95 @@ def test_boletins_conab_lidos_da_pagina():
     assert ult["url"].endswith("boletim-logistico-outubro-2026.pdf/@@download/file")
     assert multimodal.arquivos_conab(2026, 10) == ("conab/boletim-logistico-2026-10.pdf", "conab/fretes_boletim_2026-10.csv")
     assert multimodal.boletins_conab("<html>nada</html>") == []
+
+
+def _pdf_linhas(path, linhas):
+    import pymupdf
+    doc = pymupdf.open()
+    p = doc.new_page()
+    for i, linha in enumerate(linhas):
+        p.insert_text((30, 40 + 14 * i), linha, fontsize=8)
+    doc.save(path)
+
+
+def test_extrair_fretes_formato_de_nov_2026(tmp_path):
+    """Boletim de nov/2026: preços com uma casa decimal, mês com inicial maiúscula, "SC" (sem cotação) e, no meio da
+    página, uma subtabela de café em R$/saca (fica de fora: o painel é em R$/t) logo depois das rotas de grãos (que
+    não podem se perder com o cabeçalho novo)."""
+    import csv
+    pdf, out = tmp_path / "b.pdf", tmp_path / "f.csv"
+    _pdf_linhas(pdf, [
+        "Tabela 10 - Preços de fretes praticados em Minas Gerais",
+        "FRETE DE GRÃOS",
+        "ROTAS DISTÂNCIA R$ / tonelada VARIAÇÃO (%)",
+        "ORIGEM-UF DESTINO-UF KM Out/25 Set/26 Out/26 ANO MÊS",
+        "UNAÍ (MG) PIRAPORA (MG) 400 200,0 165,0 161,0 -20% -2%",
+        "ARAGUARI (MG) 425 195,0 172,5 170,0 -13% -1%",
+        "FRETE DE CAFÉ",
+        "ROTAS DISTÂNCIA R$ / saca VARIAÇÃO (%)",
+        "ORIGEM-UF DESTINO-UF KM Out/25 Set/26 Out/26 ANO MÊS",
+        "ALFENAS (MG) GUAXUPÉ (MG) 100 6,5 6,8 6,8 5% 0%",
+        "FONTE: SUPERINTENDÊNCIAS REGIONAIS - SI - Sem Informação",
+        "Tabela 11 - Preços de fretes praticados no Paraná",
+        "ROTAS DISTÂNCIA R$ / tonelada VARIAÇÃO (%)",
+        "ORIGEM-UF DESTINO-UF KM Out/25 Set/26 Out/26 ANO MÊS",
+        "PATO BRANCO (PR) SÃO PAULO (SP) 853 SC 450,0 340,0 - -24%",
+        "TOLEDO (PR) PARANAGUÁ (PR) 640 175,00 206,00 207,00 18% 0%",
+        "CASCAVEL (PR) PASSO FUNDO (RS) 1.602 175,0 1.185,0 195,0 11% 5%",
+        "CAMPO MOURÃO (PR) PARANAGUÁ (PR) 554 SI 220,0 225,0 - 2% 1",  # número da página colado ao fim da linha
+        "FONTE: SUPERINTENDÊNCIAS REGIONAIS - SI - Sem Informação",
+    ])
+    multimodal.extrair_fretes(pdf, out)
+    with open(out, encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f))
+    assert [(r["tabela"], r["origem"], r["destino"], r["km"], r["rs_t_mes3"], r["mes3"]) for r in rows] == [
+        ("Minas Gerais", "UNAÍ (MG)", "PIRAPORA (MG)", "400", "161,0", "out/26"),
+        ("Minas Gerais", "UNAÍ (MG)", "ARAGUARI (MG)", "425", "170,0", "out/26"),
+        ("Paraná", "PATO BRANCO (PR)", "SÃO PAULO (SP)", "853", "340,0", "out/26"),
+        ("Paraná", "TOLEDO (PR)", "PARANAGUÁ (PR)", "640", "207,00", "out/26"),
+        ("Paraná", "CASCAVEL (PR)", "PASSO FUNDO (RS)", "1602", "195,0", "out/26"),  # km com separador de milhar
+        ("Paraná", "CAMPO MOURÃO (PR)", "PARANAGUÁ (PR)", "554", "225,0", "out/26")]
+    assert rows[-1]["var_mes"] == "2%"
+    assert rows[2]["rs_t_mes1"] == "SC" and multimodal._num_br("SC") is None
+
+
+def test_extrair_fretes_destino_sem_uf(tmp_path):
+    """Boletim de nov/2026, Maranhão: destino sem "(UF)" ("PORTO FRANCO 156 …") sob uma origem mesclada. A linha entra
+    (sem ela, a geometria das células mescladas se perde e a página inteira sai "aprox") e a UF vem da origem, se o
+    município existe nela; sem isso, a rota fica de fora em vez de ganhar uma UF inventada."""
+    import csv
+    pdf, out = tmp_path / "b.pdf", tmp_path / "f.csv"
+    _pdf_linhas(pdf, [
+        "Tabela 7 - Preços de fretes praticados no Maranhão",
+        "ROTAS DISTÂNCIA R$ / tonelada VARIAÇÃO (%)",
+        "ORIGEM-UF DESTINO-UF KM Out/25 Set/26 Out/26 ANO MÊS",
+        "SÃO LUÍS (MA) 603 SI SI SI - -",
+        "GRAJAÚ (MA)",
+        "PORTO FRANCO 156 SI SI 98,0 - -",
+        "PARNARAMA (MA) SÃO LUÍS (MA) 515 SI SI SI - -",
+        "FONTE: SUPERINTENDÊNCIAS REGIONAIS - SI - Sem Informação",
+    ])
+    multimodal.extrair_fretes(pdf, out)
+    with open(out, encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f))
+    assert [(r["origem"], r["destino"], r["km"], r["rs_t_mes3"], r["atribuicao_origem"]) for r in rows] == [
+        ("GRAJAÚ (MA)", "SÃO LUÍS (MA)", "603", "SI", "ok"),
+        ("GRAJAÚ (MA)", "PORTO FRANCO", "156", "98,0", "ok"),
+        ("PARNARAMA (MA)", "SÃO LUÍS (MA)", "515", "SI", "ok")]
+    mun = {(multimodal.norm_nome(n), uf): (n, None) for n, uf in (("Grajaú", "MA"), ("Porto Franco", "MA"))}
+    assert multimodal.rota_frete("GRAJAÚ (MA)", "PORTO FRANCO", "ok", mun) == ("GRAJAÚ (MA)", "PORTO FRANCO (MA)", "ok")
+    assert multimodal.rota_frete("GRAJAÚ (MA)", "LUGAR NENHUM", "ok", mun) == ("GRAJAÚ (MA)", "LUGAR NENHUM", "ok")
+
+
+def test_fretes_do_mes_de_referencia():
+    """O mês dos fretes é o mais recente das tabelas; tabela com mês anterior (Piauí no boletim de nov/2026) fica de
+    fora, para o painel não misturar meses, e é registrada."""
+    r = lambda tabela, mes3: {"tabela": tabela, "mes3": mes3}  # noqa: E731
+    linhas = [r("Goiás", "Out/26"), r("Bahia", "out/26"), r("Piauí", "Set/26"), r("Piauí", "set/26")]
+    mes, do_mes, fora = multimodal.fretes_do_mes(linhas)
+    assert mes == "out/26" and do_mes == linhas[:2] and fora == [("Piauí", "set/26")]
+    assert multimodal.fretes_do_mes([r("A", "dez/25"), r("B", "jan/26")])[0] == "jan/26"
+    assert multimodal.fretes_do_mes([r("A", "Set/26")]) == ("set/26", [r("A", "Set/26")], [])
 
 
 def test_boletim_local_mais_recente(tmp_path):

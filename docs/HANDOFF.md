@@ -139,7 +139,7 @@ Cada uma com o que custa se estiver errada.
 | No Drive ficam só arquivos pequenos (CSV/JSON); os brutos não | restaurar exige rodar o `fetch` |
 | O ranking de praças mostra motos | — |
 | Série de tráfego por concessão acrescentada | — |
-| Fretes CONAB com distância implausível (25 rotas) marcados `km_suspeito` | — (sinalizados, não removidos) |
+| Fretes CONAB com distância implausível (23 rotas no boletim de nov/2026, 17 delas de MS) marcados `km_suspeito` | — (sinalizados, não removidos) |
 | Participações com 1 casa decimal | — |
 | PLA fora do ranking de taxa de acidentes (os trechos com valor continuam no mapa) | — |
 | Rótulo de tipo "Cadastro" | — |

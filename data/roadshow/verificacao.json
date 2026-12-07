@@ -2031,6 +2031,50 @@
       "url": "https://www.glp.com/global/article/consortium-led-ecorodovias-and-glp-wins-brazil-highway-concession",
       "acesso": "2026-10-22",
       "trecho": "Sao Paulo, 30 April 2021 – A consortium formed by Ecorodovias, one of the largest Brazilian integrated logistics companies, and GLP, the global investment manager specializing in logistics, has won the BR-153 highway auction"
+    },
+    "antt-ata-entrega-propostas-arco-norte": {
+      "tipo": "oficial",
+      "orgao": "ANTT — Comissão de Processo Competitivo",
+      "titulo": "Ata de entrega eletrônica de propostas no Processo Competitivo nº 02/2026 (Via Brasil BR-163)",
+      "data": "2026-11-09",
+      "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/reestruturacao-de-contratos-de-concessao/BR-163-230-PA-MT%20-%20Via%20Brasil/copy_of_processo%20competitivo/comissao-de-processo-competitivo/ata-de-entrega-de-propostas-no-processo-competitivo-no-02-2026/view",
+      "acesso": "2026-12-07",
+      "trecho": "Aos nove dias do mês de novembro do ano de dois mil e vinte e seis […] Foi registrada a entrega de proposta por uma única proponente, conforme o quadro abaixo: 15h02 Conasa Infraestrutura S.A (CNPJ nº 08.837.556/0001-49) N/A"
+    },
+    "antt-ata-leilao-arco-norte": {
+      "tipo": "oficial",
+      "orgao": "ANTT — Comissão de Processo Competitivo",
+      "titulo": "Ata de abertura dos envelopes e divulgação do resultado do Processo Competitivo nº 02/2026 (Via Brasil BR-163)",
+      "data": "2026-11-12",
+      "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/reestruturacao-de-contratos-de-concessao/BR-163-230-PA-MT%20-%20Via%20Brasil/copy_of_processo%20competitivo/comissao-de-processo-competitivo/ata-de-abertura-de-envelopes-e-divulgacao-do-resultado-do-processo-competitivo/view",
+      "acesso": "2026-12-07",
+      "trecho": "o leilão foi realizado no dia 12 de novembro de 2026, com início às 14h15 […] na B3 S.A. – Brasil, Bolsa, Balcão […] houve a apresentação de uma única proponente apta a participar da sessão pública […] Conasa Infraestrutura S.A. […] verificou-se o desconto ofertado sobre a Tarifa Básica de Pedágio, correspondente a 0,01%. Diante disso, o Diretor da Sessão Pública de Leilão declarou como vencedora do certame a proponente Conasa Infraestrutura S.A., com a manutenção da titularidade da vencedora sobre a totalidade das ações da Concessionária […] sem previsão de aporte financeiro"
+    },
+    "antt-ata-qualificacao-arco-norte": {
+      "tipo": "oficial",
+      "orgao": "ANTT — Comissão de Processo Competitivo",
+      "titulo": "Ata de análise e julgamento dos documentos de qualificação da proponente primeira colocada no Processo Competitivo nº 02/2026 (Via Brasil BR-163)",
+      "data": "2026-11-26",
+      "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/reestruturacao-de-contratos-de-concessao/BR-163-230-PA-MT%20-%20Via%20Brasil/copy_of_processo%20competitivo/comissao-de-processo-competitivo/ata-de-analise-e-julgamento-dos-documentos-de-qualificacao-da-proponente-primeira-colocada/view",
+      "acesso": "2026-12-07",
+      "trecho": "concluiu-se que a Proponente primeira colocada atende às exigências dispostas no Edital do Processo Competitivo nº 02/2026 […] esta Comissão confirma a Proponente Conasa Infraestrutura S.A. como vencedora do Leilão […] com a manutenção da titularidade sobre a totalidade das ações da Via Brasil BR-163 Concessionária de Rodovias S.A."
+    },
+    "b3-2026-11-12-arco-norte": {
+      "tipo": "oficial",
+      "orgao": "B3",
+      "titulo": "Conasa vence leilão na B3 de concessão rodoviária com R$ 15,4 bilhões em investimentos em rodovias no Mato Grosso e no Pará",
+      "data": "2026-11-12",
+      "url": "https://www.b3.com.br/pt_br/noticias/conasa-vence-leilao-na-b3-de-concessao-rodoviaria-com-r-15-4-bilhoes-em-investimentos-em-rodovias-no-mato-grosso-e-no-para.htm",
+      "acesso": "2026-12-07",
+      "trecho": "São Paulo, 12 de novembro de 2026 – A Conasa Infraestrutura S.A. foi declarada vencedora do processo competitivo para a alienação de 100% das ações da Via Brasil BR-163 Concessionária de Rodovias S.A., realizado nesta quinta-feira (12), na B3 […] O projeto prevê cerca de R$ 15,44 bilhões em investimentos e custos operacionais ao longo do contrato, cuja vigência se estende até 2046."
+    },
+    "antt-projeto-via-brasil-otimizacao": {
+      "tipo": "oficial",
+      "orgao": "ANTT",
+      "titulo": "Reestruturação de contratos de concessão — BR-163/230/PA/MT (Via Brasil)",
+      "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/reestruturacao-de-contratos-de-concessao/BR-163-230-PA-MT%20-%20Via%20Brasil",
+      "acesso": "2026-12-07",
+      "trecho": "Prazo: 20 anos a partir da assinatura do termo aditivo · Extensão: 1.009 km · Investimento Previsto (Capex): R$ 10,4 Bi · Custos Operacionais Previstos (Opex): R$ 4.7 Bi · Taxa Interna de Retorno (TIR): 12,65%"
     }
   },
   "leiloes": [
@@ -5161,11 +5205,51 @@
     {
       "chave": "rota-arco-norte",
       "ent": "rota-arco-norte",
+      "participantes": {
+        "ano": 2026,
+        "lote": "BR-163/230/MT/PA - Otimização Rota Arco Norte"
+      },
+      "concorrentes": "Otimização Rota Arco Norte (Via Brasil)",
       "campos": {
         "edital": {
           "valor": "2026-07-17",
           "fontes": [
             "rs-p117"
+          ]
+        },
+        "leilao": {
+          "valor": "2026-11-12",
+          "fontes": [
+            "antt-ata-leilao-arco-norte",
+            "b3-2026-11-12-arco-norte"
+          ]
+        },
+        "grupo_vencedor": {
+          "valor": "Conasa Infraestrutura S.A.",
+          "fontes": [
+            "antt-ata-leilao-arco-norte",
+            "antt-ata-qualificacao-arco-norte",
+            "b3-2026-11-12-arco-norte"
+          ]
+        },
+        "desagio": {
+          "valor": 0.01,
+          "fontes": [
+            "antt-ata-leilao-arco-norte",
+            "antt-ata-qualificacao-arco-norte"
+          ]
+        },
+        "assinatura": {
+          "valor": "2022-04-01",
+          "fontes": [
+            "antt-concessao-via-brasil",
+            "antt-nt-9910-2024-via-brasil"
+          ]
+        },
+        "prazo_anos": {
+          "valor": 20,
+          "fontes": [
+            "antt-projeto-via-brasil-otimizacao"
           ]
         }
       },
@@ -5174,6 +5258,24 @@
           "texto": "A ficha do RoadShow (p. 109) imprime o edital em 17/07/2025, mas o cronograma 2026 (p. 117) põe a publicação do edital em 17/07 de 2026, três meses antes do leilão de 12/11/2026; exibida a data do cronograma.",
           "fontes": [
             "rs-p117"
+          ]
+        },
+        {
+          "texto": "Processo competitivo de alienação de 100% das ações da Via Brasil BR-163 Concessionária de Rodovias S.A. Uma única proponente entregou proposta: a Conasa Infraestrutura S.A., atual controladora, que ofertou desconto de 0,01% sobre a Tarifa Básica de Pedágio, sem aporte, e mantém o controle da concessionária. A Comissão confirmou a qualificação em 26/11/2026; a homologação pela Diretoria da ANTT e o termo aditivo assinado não foram localizados até 07/12/2026.",
+          "fontes": [
+            "antt-ata-entrega-propostas-arco-norte",
+            "antt-ata-leilao-arco-norte",
+            "antt-ata-qualificacao-arco-norte",
+            "b3-2026-11-12-arco-norte"
+          ]
+        },
+        {
+          "texto": "A assinatura exibida é a do contrato original (01/04/2022, leilão de 2021). O prazo de 20 anos conta da assinatura do termo aditivo, segundo a página do projeto na ANTT; a B3 dá a vigência até 2046.",
+          "fontes": [
+            "antt-concessao-via-brasil",
+            "antt-nt-9910-2024-via-brasil",
+            "antt-projeto-via-brasil-otimizacao",
+            "b3-2026-11-12-arco-norte"
           ]
         }
       ]

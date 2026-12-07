@@ -112,6 +112,34 @@ def test_estado_editado_em_entidades_json_chega_ao_conc_sem_shp(tmp_path):
     assert set(novo["snvOnly"]) == set(conc["snvOnly"]) - set(conc["entFis"][i])
 
 
+def test_sincronizar_base_grava_os_campos_curados_e_mantem_o_recorte(tmp_path):
+    """README, roteiro 3: depois de editar uma concessão em entidades.json, `build.py --sincronizar-base` grava os
+    campos curados na base congelada (como o --shp gravaria), mantendo o recorte no SNV; a releitura volta a não mudar
+    nada."""
+    import shutil
+    b = tmp_path / "base"
+    b.mkdir()
+    for n in ("conc.json", "snv.json"):
+        shutil.copy(BASE / n, b / n)
+    d = _copia_roadshow(tmp_path)
+    ents = json.loads((d / "entidades.json").read_text(encoding="utf-8"))
+    i = next(k for k, e in enumerate(ents) if e["estado"] == "agendado2026")
+    ents[i]["estado"], ents[i]["status_texto"] = "programa", "Contrato assinado"
+    (d / "entidades.json").write_text(json.dumps(ents, ensure_ascii=False), encoding="utf-8")
+    antes = json.loads((b / "conc.json").read_text(encoding="utf-8"))
+    build.sincroniza_base(b, d)
+    depois = json.loads((b / "conc.json").read_text(encoding="utf-8"))
+    e, a = depois["entidades"][i], antes["entidades"][i]
+    assert (e["estado"], e["status_texto"]) == ("programa", "Contrato assinado")
+    assert (e["idx"], e["km_mapeado"], e["qualidade"], e["nota_trecho"]) == (a["idx"], a["km_mapeado"], a["qualidade"], a["nota_trecho"])
+    assert depois["entFis"] == antes["entFis"] and depois["fisEnt"] == antes["fisEnt"]
+    assert [x for k, x in enumerate(depois["entidades"]) if k != i] == [x for k, x in enumerate(antes["entidades"]) if k != i]
+    snv = json.loads((b / "snv.json").read_text(encoding="utf-8"))
+    assert roadshow.conc_da_base(depois, d, snv) == roadshow.curados(depois, d)
+    # mesma serialização compacta do --shp
+    assert (b / "conc.json").read_text(encoding="utf-8") == json.dumps(depois, ensure_ascii=False, separators=(",", ":"))
+
+
 def test_km_declarado_editado_reclassifica_o_recorte(tmp_path):
     conc, snv = _base()
     d = _copia_roadshow(tmp_path)
