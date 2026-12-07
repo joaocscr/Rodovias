@@ -1,6 +1,6 @@
 {
- "arquivos": 318,
- "bytes": 1973887800,
+ "arquivos": 319,
+ "bytes": 1974809529,
  "itens": [
   {
    "dominio": "agro",
@@ -1084,7 +1084,7 @@
    "dominio": "debentures",
    "descricao": "Planilha de debêntures das corretoras, fornecida ao projeto",
    "url": "",
-   "arquivo": "data/raw/debentures/Tela_XP_e_BTG_-_Deb_Isentas_16.11.xlsx",
+   "arquivo": "data/raw/debentures/Tela XP e BTG - Deb Isentas 16.11.xlsx",
    "bytes": 248565,
    "sha256": "1c1320ddf522b7fe2e00ec6eb217ad53973bfa6de533885fc767440fefb7a837",
    "periodo": "",
@@ -1095,7 +1095,7 @@
    "dominio": "debentures",
    "descricao": "Planilha de debêntures das corretoras, fornecida ao projeto",
    "url": "",
-   "arquivo": "data/raw/debentures/TradesDeMercado_01.10_-_13.11.xlsx",
+   "arquivo": "data/raw/debentures/TradesDeMercado 01.10 - 13.11.xlsx",
    "bytes": 759240,
    "sha256": "810674e938eea3385317ae1b9269cceffa2c12fe24879ec5d8adf7fca174bdbe",
    "periodo": "",
@@ -1317,11 +1317,11 @@
    "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24top=20&%24filter=Indicador%20eq%20'IPCA'%20and%20Suavizada%20eq%20'S'%20and%20baseCalculo%20eq%200&%24orderby=Data%20desc&%24format=json",
    "arquivo": "data/raw/debentures/publico/focus_ipca12m.json",
    "bytes": 3829,
-   "sha256": "8868d0e5e4e11d6784addd0c2a10bebdb00fc3a047156158bb7edf26f16f4773",
+   "sha256": "d0899939f877b06df8e15946c805845ad4184ad146ab8e10d87c63633c8cec15",
    "periodo": "",
    "licenca": "Dados abertos do Banco Central do Brasil",
-   "acesso": "2026-11-17",
-   "baixado": "2026-11-17"
+   "acesso": "2026-12-07",
+   "baixado": "2026-12-07"
   },
   {
    "dominio": "debentures",
@@ -1329,11 +1329,11 @@
    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados/ultimos/20?formato=json",
    "arquivo": "data/raw/debentures/publico/sgs_12.json",
    "bytes": 821,
-   "sha256": "ef1498dc1cb54ea5656874352958963ab078a65995d2add1b2d16e57eec618ed",
+   "sha256": "c35fdff231b4bed78e62e5ad342cb14e8706dd3206883f05a4bb50a8c74a427c",
    "periodo": "",
    "licenca": "Dados abertos do Banco Central do Brasil",
-   "acesso": "2026-11-17",
-   "baixado": "2026-11-17"
+   "acesso": "2026-12-07",
+   "baixado": "2026-12-07"
   },
   {
    "dominio": "debentures",
@@ -1345,31 +1345,31 @@
    "periodo": "",
    "licenca": "Dados abertos do Banco Central do Brasil",
    "acesso": "2026-11-17",
-   "baixado": "2026-11-17"
+   "baixado": "2026-12-07"
   },
   {
    "dominio": "debentures",
    "descricao": "Banco Central, SGS série 432 (Selic meta)",
-   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=18/09/2026&dataFinal=17/11/2026",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=08/10/2026&dataFinal=07/12/2026",
    "arquivo": "data/raw/debentures/publico/sgs_432.json",
    "bytes": 2319,
-   "sha256": "9aca90023c03e50dcbe2e3e14c48a42146220e37c3233bc5ffbc83c8ccacb95e",
+   "sha256": "348f54c068159e4668592f29ed69633159cb56b839fa108cdf74f08aacbe3b17",
    "periodo": "",
    "licenca": "Dados abertos do Banco Central do Brasil",
-   "acesso": "2026-11-17",
-   "baixado": "2026-11-17"
+   "acesso": "2026-12-07",
+   "baixado": "2026-12-07"
   },
   {
    "dominio": "debentures",
    "descricao": "ANBIMA, cadastro de debêntures (SND): características das debêntures públicas",
    "url": "https://www.debentures.com.br/exploreosnd/consultaadados/emissoesdedebentures/caracteristicas_e.asp?tip_deb=publicas&op_exc=False",
    "arquivo": "data/raw/debentures/publico/snd_caracteristicas.txt",
-   "bytes": 2886623,
-   "sha256": "7d9831867768faee26cf0ee0dc811878629e0c803b9792b564010d403b9586b2",
+   "bytes": 2903572,
+   "sha256": "ada1558ad4562a9e9e874ddb387faea083a34650cd34ee027c2a2cae67a603c1",
    "periodo": "",
    "licenca": "Consulta pública do SND (debentures.com.br, ANBIMA); a página não declara licença de reuso",
-   "acesso": "2026-11-17",
-   "baixado": "2026-11-17"
+   "acesso": "2026-12-07",
+   "baixado": "2026-12-07"
   },
   {
    "dominio": "estaduais",
@@ -3141,6 +3141,17 @@
    "periodo": "19/10/2026 a 16/11/2026",
    "licenca": "Dados da IDEX Analytics fornecidos ao projeto; os termos de uso pedem autorização para reproduzir os índices",
    "acesso": "2026-11-17"
+  },
+  {
+   "dominio": "idex",
+   "descricao": "Planilha de dados do IDEX-Infra, fornecida ao projeto",
+   "url": "",
+   "arquivo": "data/raw/idex/idex_infra_geral_datafile_2026-12.xlsx",
+   "bytes": 904780,
+   "sha256": "a64596dd86d2e5f094866a7e78bdfa90000b8908cb02a0019a726ec5691ddfb4",
+   "periodo": "04/11/2026 a 04/12/2026",
+   "licenca": "Dados da IDEX Analytics fornecidos ao projeto; os termos de uso pedem autorização para reproduzir os índices",
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "multimodal",

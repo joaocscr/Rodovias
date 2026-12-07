@@ -23,6 +23,17 @@
  },
  {
   "dominio": "idex",
+  "descricao": "Planilha de dados do IDEX-Infra, fornecida ao projeto",
+  "url": "",
+  "arquivo": "data/raw/idex/idex_infra_geral_datafile_2026-12.xlsx",
+  "bytes": 904780,
+  "sha256": "a64596dd86d2e5f094866a7e78bdfa90000b8908cb02a0019a726ec5691ddfb4",
+  "periodo": "04/11/2026 a 04/12/2026",
+  "licenca": "Dados da IDEX Analytics fornecidos ao projeto; os termos de uso pedem autorização para reproduzir os índices",
+  "acesso": "2026-12-07"
+ },
+ {
+  "dominio": "idex",
   "descricao": "Relatório mensal do IDEX-Infra, fornecido ao projeto",
   "url": "",
   "arquivo": "data/raw/idex/idex-infra-relatorio-mensal-2026-07.pdf",

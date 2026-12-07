@@ -1,16 +1,16 @@
 # Atualização dos dados — 07/12/2026
 
-Gerado por `python scripts/atualizar.py` (sem --baixar). Diferenças em relação à versão de `data/intel/` no último commit do git.
+Gerado por `python scripts/atualizar.py` (--baixar, --dominios debentures,idex). Diferenças em relação à versão de `data/intel/` no último commit do git.
 
 ## Precisa de você
 
 - **Debêntures — telas e negócios das corretoras (XP e BTG)** — tela de 16/11/2026; negócios e intenções até 13/11/2026 (24 dias atrás) — desatualizado. Exporte as telas de debêntures isentas da XP e da BTG (do dia) e os negócios (BTG) e intenções (XP) desde 13/11/2026 e mande na conversa ou salve na pasta Rodovias do Google Drive.
-- **IDEX-Infra (IDEX Analytics)** — planilha de dados até 16/11/2026 (21 dias atrás); relatório mensal até 10/2026. Salve na pasta Rodovias do Google Drive a planilha de dados mais recente do IDEX-Infra Geral (datafile .xlsx) e o último relatório mensal em PDF.
+- **IDEX-Infra (IDEX Analytics)** — planilha de dados até 04/12/2026 (3 dias atrás); relatório mensal até 10/2026. Salve na pasta Rodovias do Google Drive a planilha de dados mais recente do IDEX-Infra Geral (datafile .xlsx) e o último relatório mensal em PDF.
 - **claude/fervent-brahmagupta-im7fop** — 1 commit(s) fora do main. Junte ao branch desta atualização (git merge) antes de gerar os blocos: históricos versionados (data/indices/) podem ter dias que as fontes já tiraram do ar. Depois, o merge no main é do usuário.
 
 ## Não atualizou nesta rodada
 
-- **debentures** (pulado) — faltam as planilhas de telas e negócios em data/raw/debentures/ (arquivos do usuário; ver README, "Debêntures"); debentures.json ficou como estava
+Nada: todos os domínios pedidos rodaram.
 
 ## Novidades nas fontes (pedem ajuste no código)
 
@@ -20,18 +20,8 @@ Nenhuma.
 
 | Passo | Resultado | Detalhe |
 |---|---|---|
-| trafego | ok |  |
-| antt | ok |  |
-| carga | ok |  |
-| agro | ok |  |
-| multimodal | ok |  |
-| pipeline | ok |  |
-| debentures | pulado | faltam as planilhas de telas e negócios em data/raw/debentures/ (arquivos do usuário; ver README, "Debêntures"); debentures.json ficou como estava |
-| ida | ok |  |
+| debentures | ok |  |
 | idex | ok |  |
-| estaduais | ok |  |
-| vmda2025 | ok |  |
-| rotas | ok |  |
 | fontes_bloco | ok |  |
 | validação da verificação | ok |  |
 | build.py (HTML) | ok |  |
@@ -45,14 +35,14 @@ Registros: itens das coleções principais de cada bloco (valores preenchidos); 
 | agro | 5.571 | 5.571 | 210,6 | 210,6 | não |
 | antt | 2.116 | 2.116 | 428,1 | 428,1 | não |
 | carga | 4.312 | 4.312 | 141,3 | 141,3 | não |
-| debentures | 262 | 262 | 128,1 | 128,1 | não |
+| debentures | 262 | 262 | 128,1 | 128,1 | sim (+4 bytes) |
 | estaduais | 16.238 | 16.238 | 2.949,8 | 2.949,8 | não |
-| fontes | 57 | 57 | 31,3 | 31,5 | sim (+155 bytes) |
+| fontes | 57 | 57 | 31,5 | 31,5 | não |
 | ida | 104 | 104 | 14,9 | 14,9 | não |
-| idex | 131 | 131 | 11,1 | 11,1 | não |
-| multimodal | 3.168 | 3.207 | 412,8 | 414,8 | sim (+2,0 KB) |
+| idex | 131 | 144 | 11,1 | 12,2 | sim (+1,1 KB) |
+| multimodal | 3.207 | 3.207 | 414,8 | 414,8 | não |
 | municipios | 5.571 | 5.571 | 1.687,6 | 1.687,6 | não |
-| pipeline | 64 | 64 | 43,9 | 45,4 | sim (+1,5 KB) |
+| pipeline | 64 | 64 | 45,4 | 45,4 | não |
 | rotas | 232 | 232 | 157,8 | 157,8 | não |
 | trafego | 11.963 | 11.963 | 132,4 | 132,4 | não |
 | vmda2025 | 14.923 | 14.923 | 229,3 | 229,3 | não |
