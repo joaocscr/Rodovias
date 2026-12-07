@@ -6,7 +6,7 @@ Gerado por `scripts/build.py` a partir de `data/roadshow/verificacao.json`. Hier
 
 | Leilões verificados | Entradas só com edital | Campos oficial | Campos RoadShow | Campos imprensa | Não localizados | Não se aplica |
 |---:|---:|---:|---:|---:|---:|---:|
-| 47 | 2 | 297 | 2 | 0 | 1 | 1 |
+| 48 | 1 | 302 | 2 | 0 | 1 | 1 |
 
 ## Campos verificados
 
@@ -312,6 +312,11 @@ Gerado por `scripts/build.py` a partir de `data/roadshow/verificacao.json`. Hier
 | ecovias-rio-minas-2022 | assinatura | 19/08/2022 | oficial | — | antt-nt-1854-2026-ecovias-rio-minas, rs-p3 |
 | ecovias-rio-minas-2022 | prazo_anos | 30 anos | oficial | — | antt-nt-1854-2026-ecovias-rio-minas, antt-concessao-ecovias-rio-minas |
 | rota-arco-norte | edital | 17/07/2026 | RoadShow | 17/07/2025 | rs-p117 |
+| rota-arco-norte | leilao | 12/11/2026 | oficial | — | antt-ata-leilao-arco-norte, b3-2026-11-12-arco-norte |
+| rota-arco-norte | grupo_vencedor | Conasa Infraestrutura S.A. | oficial | — | antt-ata-leilao-arco-norte, antt-ata-qualificacao-arco-norte, b3-2026-11-12-arco-norte |
+| rota-arco-norte | desagio | 0,01% | oficial | — | antt-ata-leilao-arco-norte, antt-ata-qualificacao-arco-norte |
+| rota-arco-norte | assinatura | 01/04/2022 | oficial | — | antt-concessao-via-brasil, antt-nt-9910-2024-via-brasil |
+| rota-arco-norte | prazo_anos | 20 anos | oficial | — | antt-projeto-via-brasil-otimizacao |
 | rota-norte-catarinense | edital | ago/2027 | RoadShow | ago/2026 | rs-p153 |
 
 ## Notas
@@ -376,6 +381,8 @@ Gerado por `scripts/build.py` a partir de `data/roadshow/verificacao.json`. Hier
 - **ecovias-rio-minas-2022**: Proposta única: a ANTT registra só a Ecorodovias Concessões e Serviços, com 3,11%. O critério do leilão foi o maior valor de outorga e o menor valor da TBP, com desconto máximo de 17,50% (nota técnica da ANTT, item 17). O “Ecorodovias (10,6%)” que o RoadShow lista como outro proponente tem o mesmo valor do lance da EcoRodovias no leilão de 2021 da BR-101/116/SP/RJ (10,60%).
 - **ecovias-rio-minas-2022**: A nota técnica da ANTT dá a assinatura em 19/08/2022 (igual ao RoadShow); a página da concessão na ANTT mostra 22/08/2022.
 - **rota-arco-norte**: A ficha do RoadShow (p. 109) imprime o edital em 17/07/2025, mas o cronograma 2026 (p. 117) põe a publicação do edital em 17/07 de 2026, três meses antes do leilão de 12/11/2026; exibida a data do cronograma.
+- **rota-arco-norte**: Processo competitivo de alienação de 100% das ações da Via Brasil BR-163 Concessionária de Rodovias S.A. Uma única proponente entregou proposta: a Conasa Infraestrutura S.A., atual controladora, que ofertou desconto de 0,01% sobre a Tarifa Básica de Pedágio, sem aporte, e mantém o controle da concessionária. A Comissão confirmou a qualificação em 26/11/2026; a homologação pela Diretoria da ANTT e o termo aditivo assinado não foram localizados até 07/12/2026.
+- **rota-arco-norte**: A assinatura exibida é a do contrato original (01/04/2022, leilão de 2021). O prazo de 20 anos conta da assinatura do termo aditivo, segundo a página do projeto na ANTT; a B3 dá a vigência até 2046.
 - **rota-norte-catarinense**: A ficha do RoadShow (p. 145) imprime o edital em agosto/2026, com leilão em novembro/2027; o cronograma 2027 (p. 153) põe o edital em agosto de 2027, três meses antes do leilão; exibida a data do cronograma.
 
 ## Inabilitados
