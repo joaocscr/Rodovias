@@ -1,15 +1,16 @@
-# Atualização dos dados — 17/11/2026
+# Atualização dos dados — 07/12/2026
 
-Gerado por `python scripts/atualizar.py` (--baixar). Diferenças em relação à versão de `data/intel/` no último commit do git.
+Gerado por `python scripts/atualizar.py` (sem --baixar). Diferenças em relação à versão de `data/intel/` no último commit do git.
 
 ## Precisa de você
 
-- **Debêntures — telas e negócios das corretoras (XP e BTG)** — tela de 16/11/2026; negócios e intenções até 13/11/2026 (4 dias atrás). Exporte as telas de debêntures isentas da XP e da BTG (do dia) e os negócios (BTG) e intenções (XP) desde 13/11/2026 e mande na conversa ou salve na pasta Rodovias do Google Drive.
-- **IDEX-Infra (IDEX Analytics)** — planilha de dados até 16/11/2026 (1 dia atrás); relatório mensal até 10/2026. Salve na pasta Rodovias do Google Drive a planilha de dados mais recente do IDEX-Infra Geral (datafile .xlsx) e o último relatório mensal em PDF.
+- **Debêntures — telas e negócios das corretoras (XP e BTG)** — tela de 16/11/2026; negócios e intenções até 13/11/2026 (24 dias atrás) — desatualizado. Exporte as telas de debêntures isentas da XP e da BTG (do dia) e os negócios (BTG) e intenções (XP) desde 13/11/2026 e mande na conversa ou salve na pasta Rodovias do Google Drive.
+- **IDEX-Infra (IDEX Analytics)** — planilha de dados até 16/11/2026 (21 dias atrás); relatório mensal até 10/2026. Salve na pasta Rodovias do Google Drive a planilha de dados mais recente do IDEX-Infra Geral (datafile .xlsx) e o último relatório mensal em PDF.
+- **claude/fervent-brahmagupta-im7fop** — 1 commit(s) fora do main. Junte ao branch desta atualização (git merge) antes de gerar os blocos: históricos versionados (data/indices/) podem ter dias que as fontes já tiraram do ar. Depois, o merge no main é do usuário.
 
 ## Não atualizou nesta rodada
 
-Nada: todos os domínios pedidos rodaram.
+- **debentures** (pulado) — faltam as planilhas de telas e negócios em data/raw/debentures/ (arquivos do usuário; ver README, "Debêntures"); debentures.json ficou como estava
 
 ## Novidades nas fontes (pedem ajuste no código)
 
@@ -25,7 +26,7 @@ Nenhuma.
 | agro | ok |  |
 | multimodal | ok |  |
 | pipeline | ok |  |
-| debentures | ok |  |
+| debentures | pulado | faltam as planilhas de telas e negócios em data/raw/debentures/ (arquivos do usuário; ver README, "Debêntures"); debentures.json ficou como estava |
 | ida | ok |  |
 | idex | ok |  |
 | estaduais | ok |  |
@@ -34,7 +35,6 @@ Nenhuma.
 | fontes_bloco | ok |  |
 | validação da verificação | ok |  |
 | build.py (HTML) | ok |  |
-| RoadShow (PDF) | pulado | data/raw/roadshow.pdf ausente: os testes que conferem o PDF ficam pulados; os dados do RoadShow vêm de data/roadshow/*.json e não mudam com este comando |
 
 ## O que mudou por bloco
 
@@ -43,39 +43,28 @@ Registros: itens das coleções principais de cada bloco (valores preenchidos); 
 | Bloco | Registros antes | Registros depois | KB antes | KB depois | Mudou |
 |---|---:|---:|---:|---:|---|
 | agro | 5.571 | 5.571 | 210,6 | 210,6 | não |
-| antt | 1.938 | 2.084 | 399,2 | 423,1 | sim (+24,0 KB) |
+| antt | 2.116 | 2.116 | 428,1 | 428,1 | não |
 | carga | 4.312 | 4.312 | 141,3 | 141,3 | não |
 | debentures | 262 | 262 | 128,1 | 128,1 | não |
 | estaduais | 16.238 | 16.238 | 2.949,8 | 2.949,8 | não |
-| fontes | 57 | 57 | 31,2 | 31,3 | sim (+104 bytes) |
-| ida | 103 | 103 | 15,2 | 15,2 | não |
-| idex | 116 | 131 | 9,8 | 11,1 | sim (+1,3 KB) |
-| multimodal | 3.188 | 3.168 | 413,9 | 412,8 | sim (−1,1 KB) |
+| fontes | 57 | 57 | 31,3 | 31,5 | sim (+155 bytes) |
+| ida | 104 | 104 | 14,9 | 14,9 | não |
+| idex | 131 | 131 | 11,1 | 11,1 | não |
+| multimodal | 3.168 | 3.207 | 412,8 | 414,8 | sim (+2,0 KB) |
 | municipios | 5.571 | 5.571 | 1.687,6 | 1.687,6 | não |
-| pipeline | 64 | 64 | 42,9 | 43,7 | sim (+807 bytes) |
+| pipeline | 64 | 64 | 43,9 | 45,4 | sim (+1,5 KB) |
 | rotas | 232 | 232 | 157,8 | 157,8 | não |
 | trafego | 11.963 | 11.963 | 132,4 | 132,4 | não |
-| vmda2025 | 14.923 | 14.923 | 229,2 | 229,3 | sim (+108 bytes) |
+| vmda2025 | 14.923 | 14.923 | 229,3 | 229,3 | não |
 
 ## Curadoria manual
 
-24 itens. Cada um diz o arquivo a editar; depois rode de novo o comando.
+19 itens. Cada um diz o arquivo a editar; depois rode de novo o comando.
 
-### Leilão realizado sem resultado na camada de verificação (1)
-
-- **Rota Arco Norte (rota-arco-norte)** — leilão em 12/11/2026, a entrada em data/roadshow/verificacao.json tem só a data do edital: acrescente o resultado (data do leilão, vencedor, deságio, assinatura) com as fontes (receita em docs/HANDOFF.md §2)
-
-### Concessão ainda como a leiloar, com leilão já passado (1)
-
-- **Rota Arco Norte (rota-arco-norte)** — estado "Leilão agendado 2026", mas o leilão foi em 12/11/2026: atualize o `estado` (e `status_texto`) da concessão em data/roadshow/entidades.json e o status em data/intel/pipeline.csv, e rode `python scripts/atualizar.py`
-
-### Itens do pipeline sem fonte oficial (9)
+### Itens do pipeline sem fonte oficial (6)
 
 - **BA - PPP rodoviária estadual (~1.000 km, FDIRS/PPI; inclui piloto Oeste ~700 km) (ba-ppp-fdirs)** — fonte só de imprensa (verificado = false): procure página ou documento oficial e atualize fonte_url e verificado em data/intel/pipeline.csv
-- **MG - Quadrilátero Ferrífero (mg-quadrilatero)** — fonte só de imprensa (verificado = false): procure página ou documento oficial e atualize fonte_url e verificado em data/intel/pipeline.csv
 - **MG Lote 9 - Zona da Mata (mg-lote9-zona-da-mata)** — fonte só de imprensa (verificado = false): procure página ou documento oficial e atualize fonte_url e verificado em data/intel/pipeline.csv
-- **MT Fase 2 - demais lotes (A, B, F, G, H, I, J, K) (mt-fase2-demais)** — fonte só de imprensa (verificado = false): procure página ou documento oficial e atualize fonte_url e verificado em data/intel/pipeline.csv
-- **RS Bloco 2 (PPP, free flow, Vale do Taquari e Norte) (rs-bloco-2)** — fonte só de imprensa (verificado = false): procure página ou documento oficial e atualize fonte_url e verificado em data/intel/pipeline.csv
 - **SE - Piloto PPI de concessão simplificada (~300 km, PPP administrativa sem pedágio) (se-piloto-ppi)** — fonte só de imprensa (verificado = false): procure página ou documento oficial e atualize fonte_url e verificado em data/intel/pipeline.csv
 - **SP - Lote Centro-Oeste Paulista (sp-centro-oeste)** — fonte só de imprensa (verificado = false): procure página ou documento oficial e atualize fonte_url e verificado em data/intel/pipeline.csv
 - **SP - Lote Litoral Norte (sp-litoral-norte)** — fonte só de imprensa (verificado = false): procure página ou documento oficial e atualize fonte_url e verificado em data/intel/pipeline.csv

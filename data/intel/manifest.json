@@ -1,6 +1,6 @@
 {
- "arquivos": 306,
- "bytes": 1971215621,
+ "arquivos": 318,
+ "bytes": 1973887800,
  "itens": [
   {
    "dominio": "agro",
@@ -29,11 +29,11 @@
    "descricao": "Lista de municípios IBGE (localidades, nivelado)",
    "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios?view=nivelado",
    "arquivo": "data/raw/graos/malha/ibge_municipios.json",
-   "bytes": 2372050,
-   "sha256": "77bf68d9f5b1237522bcd28c39b8857725ebb25e913a5b13aa4a740ce67041b4",
+   "bytes": 2372053,
+   "sha256": "28df854e73f8664a78049fed4bd0ca281047cb69dff73ae7e3660812938feb98",
    "periodo": "2025 (5.571 municípios)",
    "licenca": "Dados abertos IBGE: uso livre com citação da fonte",
-   "acesso": "2026-10-20"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "agro",
@@ -103,542 +103,542 @@
   },
   {
    "dominio": "antt",
-   "descricao": "Acompanhamento anual de investimentos (obras): 24 CSVs, um por concessão, juntos",
+   "descricao": "Acompanhamento anual de investimentos (obras): 26 CSVs, um por concessão, juntos",
    "url": "https://dados.antt.gov.br/api/3/action/package_show?id=acompanhamento-anual",
    "arquivo": "data/raw/antt/acompanhamento-anual/acompanhamento-anual-investimentos.csv",
-   "bytes": 461897,
-   "sha256": "a8d64373ec4f3ad664d253d983eb128b9a459c4a7c535df98c30c0d9ba078029",
-   "periodo": "versão de 28/10/2026",
+   "bytes": 490283,
+   "sha256": "dea8d650cf646a4399dcd085a5d54ba57d61558e1f92721214733ef277b83f85",
+   "periodo": "versão de 03/12/2026",
    "licenca": "Creative Commons Atribuição (CC-BY)",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/116-sertoes",
    "arquivo": "data/raw/antt/capas/116-sertoes.html",
-   "bytes": 217666,
-   "sha256": "54ade00b5898da2a8b4d012358288ad050b5fa216baf5563c54f80a960ec2e7f",
+   "bytes": 218348,
+   "sha256": "7d367d4b714b28ea1da3bbd2c2f329c11b88134d23365ef045ac7e1cee07170d",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/Transbrasiliana",
    "arquivo": "data/raw/antt/capas/Transbrasiliana.html",
-   "bytes": 223256,
-   "sha256": "d424dccebdfc990b1fc0be4ba246722d289a04eede8d6eb79dd6bb1584b3f51d",
+   "bytes": 223938,
+   "sha256": "2569c1b1b4accdda7168095c2318048c50c12de8d17ab74c785027c00d07d5ea",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/autopista-fluminense",
    "arquivo": "data/raw/antt/capas/autopista-fluminense.html",
-   "bytes": 222605,
-   "sha256": "33c7ba35e79a635e756b5cab15cabf286fc177b6a52c95af5afd77ad1988be06",
+   "bytes": 223281,
+   "sha256": "1d3db93ff32e0b7e4bcdba79efc8258815581d383bb687f537a48675833e1efb",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/autopista-litoral-sul",
    "arquivo": "data/raw/antt/capas/autopista-litoral-sul.html",
-   "bytes": 222509,
-   "sha256": "b5a505c0e780bdb75ac1f7c5b3ddb165f1e623de9b786511a0d2de9da2c6544d",
+   "bytes": 223191,
+   "sha256": "faf9e606aeea41f9cfba5e96c91078779400cb659fca206afe064d969e219ddb",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/autopista-planalto-sul",
    "arquivo": "data/raw/antt/capas/autopista-planalto-sul.html",
-   "bytes": 220515,
-   "sha256": "57349700146cd7750b98dbc0bcab60f714071744b91a1b1e9f6b6b2a8ac5da45",
+   "bytes": 221197,
+   "sha256": "0001f21b554f8f734bf60e63b3652cda4b3a449bda7b0afa8a724189175e938d",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/autopista-regis-bittencourt",
    "arquivo": "data/raw/antt/capas/autopista-regis-bittencourt.html",
-   "bytes": 222618,
-   "sha256": "d87178897a7dc73b771f53fd3f3a465790795cfbc2ea3e9fed805f49e1d3d387",
+   "bytes": 223300,
+   "sha256": "f6dc607091d67a33d9ea26e6e1728dc649357e5eae5644944cd080e63418ff1e",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ccr-rio-sp",
    "arquivo": "data/raw/antt/capas/ccr-rio-sp.html",
-   "bytes": 221450,
-   "sha256": "f128d506ca0a0fe32b79b832f3b47a226f540cc6efcd06f8e20c3abe3575b060",
+   "bytes": 222132,
+   "sha256": "9df98eb0eea60ca601db5eba13fca8400a4d5bbc145ba282063a75046893ce44",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ccr-viacosteira",
    "arquivo": "data/raw/antt/capas/ccr-viacosteira.html",
-   "bytes": 219948,
-   "sha256": "9fcafbf080ce21f4d7ce20ee91d584af71a3e4f1686967f8bb3a36c91de9fee6",
+   "bytes": 220630,
+   "sha256": "89f45fd386d41de38a0465d4ea0a5f24ea6d4e3d4736834bd5aff14a2b780eed",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/concebra",
    "arquivo": "data/raw/antt/capas/concebra.html",
-   "bytes": 222076,
-   "sha256": "80d196e69b76719957ec6865cce1f318be200cd36a23edc6edada8747562a1b7",
+   "bytes": 222752,
+   "sha256": "a40344bc43e442e913c2731e3270579db2655e04fb97394dd69cf529739040b2",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/concer",
    "arquivo": "data/raw/antt/capas/concer.html",
-   "bytes": 221098,
-   "sha256": "06b08597f23e5385453100ef54301ea19fa3e126ca67fdd6a04998b851a97172",
+   "bytes": 221780,
+   "sha256": "9c850e22b1122650921fc03bab5540ffec0cc337f80901f0839b532e4b4a4af9",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/contratos-encerrados/ccr-ponte",
    "arquivo": "data/raw/antt/capas/contratos-encerrados__ccr-ponte.html",
-   "bytes": 213772,
-   "sha256": "5b73393cab7f53d9802e108cf3b5051e73e5f724cb1dfff7de5920853046a594",
+   "bytes": 214454,
+   "sha256": "443ca53c3f654b525021b8a70e3bc0e1121feda79731c251dc403f6780adb362",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/contratos-encerrados/concepa",
    "arquivo": "data/raw/antt/capas/contratos-encerrados__concepa.html",
-   "bytes": 213899,
-   "sha256": "a9dfd9de9fc159240fc9d3f53a1eb3ed526e6ac51972f93bb3b4f56500aa23c6",
+   "bytes": 214581,
+   "sha256": "60a2c345a2811c3ee5c4e4673182e7158b63efe903b70295cf93b41887b3df5f",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/contratos-encerrados/crt",
    "arquivo": "data/raw/antt/capas/contratos-encerrados__crt.html",
-   "bytes": 217382,
-   "sha256": "bad586ec6515d39c2eb9bbd19fe36c5635d3400f26dc5e1eeef3ebd3d99bb94e",
+   "bytes": 218064,
+   "sha256": "9cad1a3cf41ef3b5fb2040cd203109931d2f7dfc0eb486b2a957908905fe0291",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/contratos-encerrados/galvao-br-153",
    "arquivo": "data/raw/antt/capas/contratos-encerrados__galvao-br-153.html",
-   "bytes": 212594,
-   "sha256": "be78e2cd46ac9805dcc7acda7541995346cda78029b628f9e42e1075c95089c5",
+   "bytes": 213276,
+   "sha256": "a606143d5158c83e91207cdca3cb9a9bfb7db66e7d0ee2b656e9367a60593570",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/eco050",
    "arquivo": "data/raw/antt/capas/eco050.html",
-   "bytes": 221899,
-   "sha256": "270f6a9aa99b89cef0bbebfeaacebe0f38ed2d03e8cf0758e1420f446a35abaa",
+   "bytes": 222581,
+   "sha256": "d4edbf5869f3e534da85b2d3a6c3056aec57a10896ef03e77b10a2371dc3222d",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ecoponte",
    "arquivo": "data/raw/antt/capas/ecoponte.html",
-   "bytes": 223171,
-   "sha256": "3210a71e3089134c921ab0aaa4b57c93babb1e89b0c9d43ab83b224f3ec9438d",
+   "bytes": 223853,
+   "sha256": "b4acb290fbc3b3e6f5da6a20b2aa42fe331384892ee5260720c9832e894e1911",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ecoriominas",
    "arquivo": "data/raw/antt/capas/ecoriominas.html",
-   "bytes": 220471,
-   "sha256": "55655aee32ddb8ad26f2f647d929e3f2841dad61f0122b33c2dd7f1e463a8924",
+   "bytes": 221147,
+   "sha256": "78b89b4704ff9c73b46c0ff2a56c6b4453d0f23aa349d20b676a0a3139d0078b",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ecosul-contrato-encerrado",
    "arquivo": "data/raw/antt/capas/ecosul-contrato-encerrado.html",
-   "bytes": 221279,
-   "sha256": "2764d2847c1849c17601d731f775c15132a16634d4fb5c6bd51fe5385983819f",
+   "bytes": 221961,
+   "sha256": "15e1680f8136cf7bbd234b17bc528b6747f41b55d206ef0ffdb57bddd67f929c",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ecovias-araguaia",
    "arquivo": "data/raw/antt/capas/ecovias-araguaia.html",
-   "bytes": 220301,
-   "sha256": "bd6d02d18b6891d56348b8d13ad16d8ee0990637f7e89d7a15dc82a2f421268a",
+   "bytes": 220983,
+   "sha256": "f7d7c789751cf89e8dbd85f193a1a9a8423ab387d2405d71ecfc3d3a3ea89354",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ecovias-capixaba",
    "arquivo": "data/raw/antt/capas/ecovias-capixaba.html",
-   "bytes": 222234,
-   "sha256": "cd16846a22c981aaefa8dd6c9599dbaddae9925482f1e8c2525a8350e8150aa1",
+   "bytes": 222916,
+   "sha256": "43c8bc783655d36353210d85dbef0c64d75b23f9f9ec755555d9f583ada63d65",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ecovias-das-gerais",
    "arquivo": "data/raw/antt/capas/ecovias-das-gerais.html",
-   "bytes": 214936,
-   "sha256": "7ee464a87e695c38afbedbece79d875aad62487c78cde8c2fd3be10dc1ca692b",
+   "bytes": 215618,
+   "sha256": "51e3c90bea3bf6c0b351b5ced9110d50b742c69ed33fc82d9ac21e134781e149",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ecovias-do-cerrado",
    "arquivo": "data/raw/antt/capas/ecovias-do-cerrado.html",
-   "bytes": 221494,
-   "sha256": "172741f590b026ac413a5bbac22979a270a38f77502d38c1d1b9f9a19663ada1",
+   "bytes": 222176,
+   "sha256": "fec0867e4609b2fc6831aff0b97e8be046e1afb9c60a7b8d2ac641fc2a96755f",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/elovias",
    "arquivo": "data/raw/antt/capas/elovias.html",
-   "bytes": 218146,
-   "sha256": "44a4ae4ca9bb5ae989617b71f5369704fdfcb40498f033add818e0e36a04d607",
+   "bytes": 218828,
+   "sha256": "c50fc4aa9cecb28bef0f8929b2e9f4a626e355f39fec1534b3a33fa2820fbad5",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/epr-iguacu",
    "arquivo": "data/raw/antt/capas/epr-iguacu.html",
-   "bytes": 219733,
-   "sha256": "ef458168693d51f60229b2f00cdf217ff2280bf8d17ae8352b0595ebef052d46",
+   "bytes": 220409,
+   "sha256": "4fa3d103889045401aef2b4be84d292345e5f83a2f185e49a8d5ed9ef63ee8f7",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/epr-litoral-pioneiro",
    "arquivo": "data/raw/antt/capas/epr-litoral-pioneiro.html",
-   "bytes": 218196,
-   "sha256": "62f71d1fba48bcf2881127b18f93f84e079c9976078ab9a5d48966fcd5372ab6",
+   "bytes": 218878,
+   "sha256": "0fb4832d06cb90840271af21a807608e69d8d0a85c71ca78b78e603aa543dfe8",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/epr-parana",
    "arquivo": "data/raw/antt/capas/epr-parana.html",
-   "bytes": 218355,
-   "sha256": "caeb57d935f26ad1af92ba2c4bd623d80a0925508be63ef6a7a8726f1e22885b",
+   "bytes": 219037,
+   "sha256": "736eda11eaf9a9add0b7472416a4da374e0efc619eedcce0d6663688fb729e64",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/epr-via-mineira",
    "arquivo": "data/raw/antt/capas/epr-via-mineira.html",
-   "bytes": 217811,
-   "sha256": "0e5b0f2bd2b31334af5fca94da17587ffc32ac1dcab5b59b7fa482082cbca661",
+   "bytes": 218493,
+   "sha256": "6977e34d746fac6a1fc094002b431506f026b16ca146ec8f1392be381934dcf2",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Lista de concessões (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias",
    "arquivo": "data/raw/antt/capas/lista.html",
-   "bytes": 250200,
-   "sha256": "81123bd8051582da011f750fd6e07cbff89635cbcf1978d4d16be0496b783863",
+   "bytes": 250882,
+   "sha256": "31a8321ffdf24f760522c4b9c02a97482f13b5a543a9d62a821ebee59837c482",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/motiva-minas-sp",
    "arquivo": "data/raw/antt/capas/motiva-minas-sp.html",
-   "bytes": 220362,
-   "sha256": "936df10ae81daba5d1e4c353e445d6e20266210664344c7cf8b78f02f423baba",
+   "bytes": 221044,
+   "sha256": "5f0878fccf9ee29c992d602a5a58c833a76d178b6b695c27f0b8245472387607",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/motiva-pantanal",
    "arquivo": "data/raw/antt/capas/motiva-pantanal.html",
-   "bytes": 219991,
-   "sha256": "7578e9ae0aa18ab9cfb970547b44c1b4afb5ffce62253f6062224384840849cc",
+   "bytes": 220673,
+   "sha256": "d41aa12055d2f2628fc771617e415380e3c1ba7175a1c81015caea1901b5e540",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/nova-364",
    "arquivo": "data/raw/antt/capas/nova-364.html",
-   "bytes": 219044,
-   "sha256": "99ea9807dd88a8741151b60bb37d58a03081247334d5cf9814b8e650fa8cdc7d",
+   "bytes": 219720,
+   "sha256": "6e7849cb37d4dee009721048977ed7804a79b23aac43812d31c37d733e15174e",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/nova-381",
    "arquivo": "data/raw/antt/capas/nova-381.html",
-   "bytes": 219044,
-   "sha256": "a2af296775e0d6fae1866340569eda3cfae40ad16047dd47cff00bfe8e4e751e",
+   "bytes": 219726,
+   "sha256": "26109559e0f7a11cb76494f4716c98cdad35aac5996d43a635f328ed1b841b7f",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/nova-dutra",
    "arquivo": "data/raw/antt/capas/nova-dutra.html",
-   "bytes": 220135,
-   "sha256": "0380fd99a3c813a09f6fdbc43b6dade666c575d222312460176fbab5032b4dc8",
+   "bytes": 220817,
+   "sha256": "6d233b709ae11ea47559e089343d685ce41205b537a56fc7cf69f6786da367ff",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/pr-vias",
    "arquivo": "data/raw/antt/capas/pr-vias.html",
-   "bytes": 219859,
-   "sha256": "08aaf410e8ec4c90b581e7cc332fd2c5911904626a2374ec22a2b0925fb02703",
+   "bytes": 220541,
+   "sha256": "ac1d7661dc9932016b796c3f9d7dec4cc5861193d5b601d62be113e8584131a2",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/rodovia-do-aco-caducidade-declarada",
    "arquivo": "data/raw/antt/capas/rodovia-do-aco-caducidade-declarada.html",
-   "bytes": 220410,
-   "sha256": "5219d68ab83b6b6ede48a0102b202f71d8a4cdcd46b65b9049ee891b6ff7b3ff",
+   "bytes": 221092,
+   "sha256": "4f1b84633a93b2bc0c5af137640fccd1a9800edb8d59151119eb2642df95a617",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/rota-agro",
    "arquivo": "data/raw/antt/capas/rota-agro.html",
-   "bytes": 218362,
-   "sha256": "18af048ab3951e20e9538e1cdec89477a35bb4ad1a4244a7ea51c5e69ae3b8c7",
+   "bytes": 219044,
+   "sha256": "4ccf80f545cc1181c9c68284fb01f2d136a4851f85390102feed259fc5146383",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/rota-do-oeste",
    "arquivo": "data/raw/antt/capas/rota-do-oeste.html",
-   "bytes": 221382,
-   "sha256": "8065be53a5713cc8bae2a5fcce8971f96963cbf288b5dcecdfa45d9f59f7bacf",
+   "bytes": 222064,
+   "sha256": "77e8d9b0eded4ebd0a47b93c50153ce48332a77c3a2e89e1325b9f3620473703",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/rota-sertaneja",
    "arquivo": "data/raw/antt/capas/rota-sertaneja.html",
-   "bytes": 218899,
-   "sha256": "fa5a647034bd574c58fa716f9be963a575da4eec6439cb1961ad467f073ce87a",
+   "bytes": 219581,
+   "sha256": "4a446ee4ffc32aca67b37892a73ac3e7ec1213368ae378710487daaa4fefe9db",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/rota-verde-goias",
    "arquivo": "data/raw/antt/capas/rota-verde-goias.html",
-   "bytes": 219353,
-   "sha256": "aebe990f8a7d7b82ebc0020185f5fa95251c1de780674f4adbe91c1b0470733c",
+   "bytes": 220035,
+   "sha256": "ceaa57151012e741105903cede60af1796dad169f8b8882b701a864d1fd3d96b",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/via-040",
    "arquivo": "data/raw/antt/capas/via-040.html",
-   "bytes": 220825,
-   "sha256": "0bf5d59c5270af2d0838ba875c49729d96122bd7a3949b915eb9eb74aa1d01af",
+   "bytes": 221507,
+   "sha256": "a0e5aa9e66de04d05cc9e747c6f58a4a3b97c1384af5e9a9b3739ef62877db30",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/via-araucaria",
    "arquivo": "data/raw/antt/capas/via-araucaria.html",
-   "bytes": 218733,
-   "sha256": "fad744b5da9f3c37dccca962719cd627764f8e56983191bbab786e7f908201fa",
+   "bytes": 219415,
+   "sha256": "787fff81ef654254e7bb2d1a43244366e5d5c9d8fac9616e46035d30a15a6863",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/via-bahia",
    "arquivo": "data/raw/antt/capas/via-bahia.html",
-   "bytes": 220436,
-   "sha256": "8d46fd7a9705de4f100f93fd9fdece03e6118109ff59cf3a05ac855d69d091bb",
+   "bytes": 221118,
+   "sha256": "a6b2a7839289cad1250dcde25cc3b8a2e8ea5177f8aa4f31881229ab97a52e98",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/via-brasil",
    "arquivo": "data/raw/antt/capas/via-brasil.html",
-   "bytes": 221528,
-   "sha256": "831d9066c15e48969da6c01d9e611e4068da96a1af89f678fbfd2a3781147e77",
+   "bytes": 222204,
+   "sha256": "5a0979fae4f1bd2be6faeb1b7760eb93decb33899fba36412459ddc019b9efb4",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/via-campos",
    "arquivo": "data/raw/antt/capas/via-campos.html",
-   "bytes": 216689,
-   "sha256": "d5a1d7509ff170097a55b7ba5b4d84efc4a05eb60e10ec88eceb4860db3b04bc",
+   "bytes": 217371,
+   "sha256": "332ea613d92be39f0276fa37a95f71e021b1517a190c9a7b461977a13d09c450",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/via-cristais",
    "arquivo": "data/raw/antt/capas/via-cristais.html",
-   "bytes": 218573,
-   "sha256": "25ec249d82485b95064844e7a3bf8d777dc97da97d9e68a2f146486384505172",
+   "bytes": 219255,
+   "sha256": "2fc0d62f71be2cd108f6f9795e1e12fcb08d7bfaf7fd6f2d62437e1d3228f9f9",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/viasul",
    "arquivo": "data/raw/antt/capas/viasul.html",
-   "bytes": 219836,
-   "sha256": "53be5347b1c3f450924d9c3daa4bec472769e046d6f8a6bfb2c7deb075625c00",
+   "bytes": 220518,
+   "sha256": "e2bef95591478bdc86e2c320e3623fbe3e2e6ccb812cb24efb65184c845e6c02",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Capa da concessão (gov.br/antt)",
    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/way-262",
    "arquivo": "data/raw/antt/capas/way-262.html",
-   "bytes": 219242,
-   "sha256": "850874065a0adcd25a0d50541d4820049181982e5d893a8a33c48b75d5b96137",
+   "bytes": 219924,
+   "sha256": "8b832899c9b803cf382152cba1304b25fcd32b80f9ea20958b951bbed3cad2b2",
    "periodo": "",
    "licenca": "",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Metadados CKAN: acompanhamento-anual",
    "url": "https://dados.antt.gov.br/api/3/action/package_show?id=acompanhamento-anual",
    "arquivo": "data/raw/antt/ckan/acompanhamento-anual.json",
-   "bytes": 54939,
-   "sha256": "e2262e1843d54320b4ad343d01c04b8f621c33dd8f83ba8e9ccaf3ff25e09b84",
+   "bytes": 59116,
+   "sha256": "dbd0b4f7a21f9b825ddfdf507ed3f9e52fbbfefcb5c7e538236df75e9fc04bd6",
    "periodo": "",
    "licenca": "Creative Commons Atribuição (CC-BY)",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
@@ -700,11 +700,11 @@
    "descricao": "Metadados CKAN: volume-sat",
    "url": "https://dados.antt.gov.br/api/3/action/package_show?id=volume-sat",
    "arquivo": "data/raw/antt/ckan/volume-sat.json",
-   "bytes": 97436,
-   "sha256": "27719584ca09587b1188edb66c779378d78aa13cd820de684ce8efc796b58cdb",
+   "bytes": 97435,
+   "sha256": "a2795e38ca7f5aedcee13b79f675b4b422286c4be56d5832804833495698bf0d",
    "periodo": "",
    "licenca": "Creative Commons Atribuição (CC-BY)",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
@@ -788,11 +788,11 @@
    "descricao": "Volume nos SATs (mensal consolidado)",
    "url": "https://dados.antt.gov.br/dataset/aed27116-0c17-4eba-8e06-3fbe824cfed5/resource/254b448e-d8be-4511-9037-0ccc11f2cc15/download/volume-sat-_mensal_consolidado.csv",
    "arquivo": "data/raw/antt/sat/254b448e-d8be-4511-9037-0ccc11f2cc15_volume-sat-_mensal_consolidado.csv",
-   "bytes": 5309406,
-   "sha256": "8a7f8d08b533b27448c9fc525e06e80dca6b009fb6f5a5646ba1bf065045c657",
+   "bytes": 5327764,
+   "sha256": "e208c6ada2933742e71a568da1f067b156c2a2d09ca9aacd6c80893cde5cc333",
    "periodo": "2022-2026",
    "licenca": "Creative Commons Atribuição (CC-BY)",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
@@ -800,21 +800,21 @@
    "url": "https://dados.antt.gov.br/dataset/aed27116-0c17-4eba-8e06-3fbe824cfed5/resource/2978cb6c-67be-4f85-9bd6-865284fb0f4f/download/volume-sat-aco_mensal_consolidado.csv",
    "arquivo": "data/raw/antt/sat/volume-sat-aco_mensal_consolidado.csv",
    "bytes": 1124759,
-   "sha256": "831695059c42ba8cb3b74f3e7dd376e118fca630c15ee3d5bd5002ae59fcec41",
+   "sha256": "d9af18646d69c720edd592ff6beeea9f4691e18b2fef10f4efefd1e5ba855aa7",
    "periodo": "2022-2026",
    "licenca": "Creative Commons Atribuição (CC-BY)",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Volume nos SATs (mensal consolidado)",
    "url": "https://dados.antt.gov.br/dataset/aed27116-0c17-4eba-8e06-3fbe824cfed5/resource/2789ddd0-8e2d-4266-8155-74d944d401c1/download/volume-sat-af_mensal_consolidado.csv",
    "arquivo": "data/raw/antt/sat/volume-sat-af_mensal_consolidado.csv",
-   "bytes": 473322,
-   "sha256": "af1a302bb91b486bb02864ddaa9859e6edb361aee012de4c3b4e0264de4c6f08",
+   "bytes": 474862,
+   "sha256": "b662d171c4973117f57c7a2d8ee6d960e0ab1c5efabb40d64e54be27e1ca1319",
    "periodo": "2022-2026",
    "licenca": "Creative Commons Atribuição (CC-BY)",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
@@ -832,44 +832,44 @@
    "descricao": "Volume nos SATs (mensal consolidado)",
    "url": "https://dados.antt.gov.br/dataset/aed27116-0c17-4eba-8e06-3fbe824cfed5/resource/e55f55cd-e488-448a-a1dd-796c0e8d56f1/download/volume-sat-als_mensal_consolidado.csv",
    "arquivo": "data/raw/antt/sat/volume-sat-als_mensal_consolidado.csv",
-   "bytes": 1161006,
-   "sha256": "205841783411a8e81d74b27cc013fefdf2e2c312f405ca933bbbdc4e4bb8eef7",
+   "bytes": 1169006,
+   "sha256": "3b2c2a740486d99c3d5ec4dfcaf89c51e63e4cdb3051ebfb9fa33db9ee1a61ac",
    "periodo": "2022-2026",
    "licenca": "Creative Commons Atribuição (CC-BY)",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Volume nos SATs (mensal consolidado)",
    "url": "https://dados.antt.gov.br/dataset/aed27116-0c17-4eba-8e06-3fbe824cfed5/resource/09061b30-0132-4957-be16-0732c5317a57/download/volume-sat-aps_mensal_consolidado.csv",
    "arquivo": "data/raw/antt/sat/volume-sat-aps_mensal_consolidado.csv",
-   "bytes": 521466,
-   "sha256": "e5ce082726da09036dbe03ffe278cce9a0120d344d6cc1a22155fc0012c90ec0",
+   "bytes": 521784,
+   "sha256": "5006dfc80ea136a0e1359a7fd4b84520bc084f36a80be13f221448ef024b00d5",
    "periodo": "2022-2026",
    "licenca": "Creative Commons Atribuição (CC-BY)",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Volume nos SATs (mensal consolidado)",
    "url": "https://dados.antt.gov.br/dataset/aed27116-0c17-4eba-8e06-3fbe824cfed5/resource/83f89fb9-6bff-4aac-a2ac-921a7bde1f8f/download/volume-sat-arb_mensal_consolidado.csv",
    "arquivo": "data/raw/antt/sat/volume-sat-arb_mensal_consolidado.csv",
-   "bytes": 311628,
-   "sha256": "b7f82e93ce61eb608c2b21cc8743255d4734940fdb6cfc528def48d2b2aae6bd",
+   "bytes": 311804,
+   "sha256": "87f02146dc2c8ab62b75eac4697e24ae70d9a45a3db58142e8c5344bbe2e5524",
    "periodo": "2022-2026",
    "licenca": "Creative Commons Atribuição (CC-BY)",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Volume nos SATs (mensal consolidado)",
    "url": "https://dados.antt.gov.br/dataset/aed27116-0c17-4eba-8e06-3fbe824cfed5/resource/4443a39e-6edd-4ea9-8e40-59b2ef355b92/download/volume-sat-concebra_mensal_consolidado.csv",
    "arquivo": "data/raw/antt/sat/volume-sat-concebra_mensal_consolidado.csv",
-   "bytes": 501761,
-   "sha256": "be3d32e5a46588882342aef4012648464ebb9e500b98311eacef2ccf9b91d5ac",
+   "bytes": 509060,
+   "sha256": "b08d9296b1bd322bb863739cd24d9287a2ee6e2bef583daebe8aaf409d62001e",
    "periodo": "2022-2026",
    "licenca": "Creative Commons Atribuição (CC-BY)",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
@@ -909,44 +909,44 @@
    "descricao": "Volume nos SATs (mensal consolidado)",
    "url": "https://dados.antt.gov.br/dataset/aed27116-0c17-4eba-8e06-3fbe824cfed5/resource/b797cc36-9430-4749-80e2-338cb0174bb2/download/volume-sat-ecoponte_mensal_consolidado.csv",
    "arquivo": "data/raw/antt/sat/volume-sat-ecoponte_mensal_consolidado.csv",
-   "bytes": 1802863,
-   "sha256": "947bd52cb8a452873ebd66c7bf2229df039357f7eed41b1ab5c1058ba86fae20",
+   "bytes": 1802878,
+   "sha256": "9976deb69f03aeb9eb08642e8f5d569530a2164570012c289cdd909cfe7f18c4",
    "periodo": "2022-2026",
    "licenca": "Creative Commons Atribuição (CC-BY)",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Volume nos SATs (mensal consolidado)",
    "url": "https://dados.antt.gov.br/dataset/aed27116-0c17-4eba-8e06-3fbe824cfed5/resource/526ffe96-b29e-4c6c-8730-9b9c72791061/download/volume-sat-ecoriominas_mensal_consolidado.csv",
    "arquivo": "data/raw/antt/sat/volume-sat-ecoriominas_mensal_consolidado.csv",
-   "bytes": 5100129,
-   "sha256": "cc76a59c3fcaccdd8562ff1f0e9a271856c3dce4d8a8c326469c3cbc692d59e7",
+   "bytes": 5100630,
+   "sha256": "760e50f0e57e8bc04627c0c3d561d55e2a5b0ae655b233d7cafa18bb6e7fb9a0",
    "periodo": "2022-2026",
    "licenca": "Creative Commons Atribuição (CC-BY)",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Volume nos SATs (mensal consolidado)",
    "url": "https://dados.antt.gov.br/dataset/aed27116-0c17-4eba-8e06-3fbe824cfed5/resource/a0fd0e17-02b8-4414-a97b-0b3b42e43206/download/volume-sat-ecoviasaraguaia_mensal_consolidado.csv",
    "arquivo": "data/raw/antt/sat/volume-sat-ecoviasaraguaia_mensal_consolidado.csv",
-   "bytes": 9501652,
-   "sha256": "cd280531b6669f9df1fce32fc941d656116e5e5dcb8f762e6788c4cb7a78df44",
+   "bytes": 9502104,
+   "sha256": "11ca2b6b60d6e14812795c1dc32aba0e44cc6ccaafd3997578d6903c8240c818",
    "periodo": "2022-2026",
    "licenca": "Creative Commons Atribuição (CC-BY)",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Volume nos SATs (mensal consolidado)",
    "url": "https://dados.antt.gov.br/dataset/aed27116-0c17-4eba-8e06-3fbe824cfed5/resource/d2c5810c-b034-44e6-b892-b840cb03270a/download/volume-sat-ecoviasdocerrado_mensal_consolidado.csv",
    "arquivo": "data/raw/antt/sat/volume-sat-ecoviasdocerrado_mensal_consolidado.csv",
-   "bytes": 3919143,
-   "sha256": "2c906bce085e062517f2882f448184fe7c90ad9ab7782f780006beb95ccb0eb2",
+   "bytes": 3919643,
+   "sha256": "a777aeb1927858cbcba5d8c5d9cd1ca8675a7271279b128e85349dbff96b5f29",
    "periodo": "2022-2026",
    "licenca": "Creative Commons Atribuição (CC-BY)",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
@@ -964,33 +964,33 @@
    "descricao": "Volume nos SATs (mensal consolidado)",
    "url": "https://dados.antt.gov.br/dataset/aed27116-0c17-4eba-8e06-3fbe824cfed5/resource/91c2db83-7b09-418d-8f68-60a93929cf99/download/volume-sat-pantanal_mensal_consolidado.csv",
    "arquivo": "data/raw/antt/sat/volume-sat-pantanal_mensal_consolidado.csv",
-   "bytes": 12656446,
-   "sha256": "7b668af9fc49d690ea0738d0ae8247a638c513affa0842004f92a51148afc532",
+   "bytes": 12668570,
+   "sha256": "ed9bfd792f820d6545836ef39dbd18fc1477c2741d3ef41af88875ba3a678b7d",
    "periodo": "2022-2026",
    "licenca": "Creative Commons Atribuição (CC-BY)",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Volume nos SATs (mensal consolidado)",
    "url": "https://dados.antt.gov.br/dataset/aed27116-0c17-4eba-8e06-3fbe824cfed5/resource/e6622221-cc90-4397-a7ee-51ebecf3bec2/download/volume-sat-riosp_mensal_consolidado.csv",
    "arquivo": "data/raw/antt/sat/volume-sat-riosp_mensal_consolidado.csv",
-   "bytes": 4395203,
-   "sha256": "e36771ee15d3c688bd3dbadc3db094524c5a323db38652e345b77843950c85fa",
+   "bytes": 4411792,
+   "sha256": "49b0ae55cd0d93d8a695397f168b1d1beba97e1fb741d6b82ebfb934b4d01109",
    "periodo": "2022-2026",
    "licenca": "Creative Commons Atribuição (CC-BY)",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Volume nos SATs (mensal consolidado)",
    "url": "https://dados.antt.gov.br/dataset/aed27116-0c17-4eba-8e06-3fbe824cfed5/resource/6aba827f-7534-499b-bc88-da1f2ddc10cc/download/volume-sat-trans_mensal_consolidado.csv",
    "arquivo": "data/raw/antt/sat/volume-sat-trans_mensal_consolidado.csv",
-   "bytes": 2320741,
-   "sha256": "ca4c4046860152f0f2d0114f437bc47c491febde23a1634be22091a3e08cc21a",
+   "bytes": 2477115,
+   "sha256": "8af48c1a9644dcb7ff388a3da628cb65b997baaa963b0322e409d0fc1296441f",
    "periodo": "2022-2026",
    "licenca": "Creative Commons Atribuição (CC-BY)",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
@@ -998,21 +998,21 @@
    "url": "https://dados.antt.gov.br/dataset/aed27116-0c17-4eba-8e06-3fbe824cfed5/resource/998c9d1c-98b1-4ca5-8477-b0c08eb2665c/download/volume-sat-via040_mensal_consolidado.csv",
    "arquivo": "data/raw/antt/sat/volume-sat-via040_mensal_consolidado.csv",
    "bytes": 148621,
-   "sha256": "4615ae90bb43bbb9e6dfdfcde045b5138847bc38f5eb407e008caae4245ab364",
+   "sha256": "133612cbf6560c9f16c7fa942bbd18aa5648b0d2714d755c04da1aee8f57a776",
    "periodo": "2022-2026",
    "licenca": "Creative Commons Atribuição (CC-BY)",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
    "descricao": "Volume nos SATs (mensal consolidado)",
    "url": "https://dados.antt.gov.br/dataset/aed27116-0c17-4eba-8e06-3fbe824cfed5/resource/c386158d-d738-4e6f-bf96-23a49697f820/download/volume-sat-viacosteira_mensal_consolidado.csv",
    "arquivo": "data/raw/antt/sat/volume-sat-viacosteira_mensal_consolidado.csv",
-   "bytes": 2414663,
-   "sha256": "16bd64462cb64e7f91dc5d930f6975d2c76a778274cc5e0f94717038a83cf26a",
+   "bytes": 2452834,
+   "sha256": "e70adfdd0872cd4f51a2e1924648925f73c2ff4c8526493f63a07ba90a0af752",
    "periodo": "2022-2026",
    "licenca": "Creative Commons Atribuição (CC-BY)",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
@@ -1030,11 +1030,11 @@
    "descricao": "Volume nos SATs (mensal consolidado)",
    "url": "https://dados.antt.gov.br/dataset/aed27116-0c17-4eba-8e06-3fbe824cfed5/resource/8d350e8b-7ec2-41f5-86cc-8b8f4528268b/download/volume-sat-viasul_mensal_consolidado.csv",
    "arquivo": "data/raw/antt/sat/volume-sat-viasul_mensal_consolidado.csv",
-   "bytes": 14885073,
-   "sha256": "2dd5b1b91e9005755cb743b6265e376a4ad913281f1d6504b98e9f309a848ced",
+   "bytes": 14992182,
+   "sha256": "70bd79e2de214720b775d66787a96b4fa24fb77db32097a8b11f4f04bcc947e3",
    "periodo": "2022-2026",
    "licenca": "Creative Commons Atribuição (CC-BY)",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "antt",
@@ -1247,6 +1247,72 @@
   },
   {
    "dominio": "debentures",
+   "descricao": "ANBIMA, taxas indicativas dos títulos públicos de 27/11/2026 (NTN-B)",
+   "url": "https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261127.txt",
+   "arquivo": "data/raw/debentures/publico/anbima_ms/ms261127.txt",
+   "bytes": 6720,
+   "sha256": "72773804d99a5ffe1c7ae09ffec3269afac6bba3b9107c94f00189788f44682b",
+   "periodo": "27/11/2026",
+   "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+   "acesso": "2026-12-07"
+  },
+  {
+   "dominio": "debentures",
+   "descricao": "ANBIMA, taxas indicativas dos títulos públicos de 30/11/2026 (NTN-B)",
+   "url": "https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261130.txt",
+   "arquivo": "data/raw/debentures/publico/anbima_ms/ms261130.txt",
+   "bytes": 6742,
+   "sha256": "413ba15f01e069facaead45d02f604ad9a13729fb46f50bd77992b0213bcee41",
+   "periodo": "30/11/2026",
+   "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+   "acesso": "2026-12-07"
+  },
+  {
+   "dominio": "debentures",
+   "descricao": "ANBIMA, taxas indicativas dos títulos públicos de 01/12/2026 (NTN-B)",
+   "url": "https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261201.txt",
+   "arquivo": "data/raw/debentures/publico/anbima_ms/ms261201.txt",
+   "bytes": 6702,
+   "sha256": "2a3ef3368c15340e188545a16f3b482575e2b85cb62479847b3b248f4a8af4e8",
+   "periodo": "01/12/2026",
+   "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+   "acesso": "2026-12-07"
+  },
+  {
+   "dominio": "debentures",
+   "descricao": "ANBIMA, taxas indicativas dos títulos públicos de 02/12/2026 (NTN-B)",
+   "url": "https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261202.txt",
+   "arquivo": "data/raw/debentures/publico/anbima_ms/ms261202.txt",
+   "bytes": 6763,
+   "sha256": "9dacaa2d13e47901544e7b487dc9ef833e8490356049ca0011617117b1296974",
+   "periodo": "02/12/2026",
+   "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+   "acesso": "2026-12-07"
+  },
+  {
+   "dominio": "debentures",
+   "descricao": "ANBIMA, taxas indicativas dos títulos públicos de 03/12/2026 (NTN-B)",
+   "url": "https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261203.txt",
+   "arquivo": "data/raw/debentures/publico/anbima_ms/ms261203.txt",
+   "bytes": 6704,
+   "sha256": "3b57bfa07a0fd797d6bf639b6a9bdc91b9280d5d1b4f4b6d64a698fe48410f72",
+   "periodo": "03/12/2026",
+   "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+   "acesso": "2026-12-07"
+  },
+  {
+   "dominio": "debentures",
+   "descricao": "ANBIMA, taxas indicativas dos títulos públicos de 04/12/2026 (NTN-B)",
+   "url": "https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261204.txt",
+   "arquivo": "data/raw/debentures/publico/anbima_ms/ms261204.txt",
+   "bytes": 6697,
+   "sha256": "774bdb8afa8092dfa4b05c2921cb637da0d5f8d8fa00244a5a43555bb9a089fe",
+   "periodo": "04/12/2026",
+   "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+   "acesso": "2026-12-07"
+  },
+  {
+   "dominio": "debentures",
    "descricao": "Banco Central, expectativas de mercado (Focus): IPCA 12 meses",
    "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24top=20&%24filter=Indicador%20eq%20'IPCA'%20and%20Suavizada%20eq%20'S'%20and%20baseCalculo%20eq%200&%24orderby=Data%20desc&%24format=json",
    "arquivo": "data/raw/debentures/publico/focus_ipca12m.json",
@@ -1310,748 +1376,770 @@
    "descricao": "ABCR — lista de fichas de concessionárias (API WordPress)",
    "url": "https://melhoresrodovias.org.br/wp-json/wp/v2/cadastro-concessiona?per_page=100",
    "arquivo": "data/raw/estaduais/abcr/api_conc.json",
-   "bytes": 611876,
-   "sha256": "422e3bc345c14fb8278e3a95bac9faf0a41a81eb265893b321dc5868d4a9e554",
+   "bytes": 629802,
+   "sha256": "65f6bc8f53454112fcb95b422c073dbcc8a4b33b5d8bc40be67f0fdbb15358c3",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha bahia-norte-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/bahia-norte-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/bahia-norte-estadual.html",
-   "bytes": 531982,
-   "sha256": "9e4e6f23e7e09c253f3a116daf08e10dcf83b155fdcdd2730f4940295f316241",
+   "bytes": 542932,
+   "sha256": "2c2c71e8fecde47e1deb3df00d0648bf6e93c67256a28be72b944592f4f67704",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha caminhos-da-serra-gaucha-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/caminhos-da-serra-gaucha-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/caminhos-da-serra-gaucha-estadual.html",
-   "bytes": 531520,
-   "sha256": "75e6a0be3018e1d5f0bf8eb9033718b14f0bb47841f8de7d07166dd6ebe17b87",
+   "bytes": 542470,
+   "sha256": "0de07d3e3ec953b6a7e7a1759919df3b4333ec3a577dd1617167ff061bb32aae",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ccr-autoban-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ccr-autoban-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ccr-autoban-estadual.html",
-   "bytes": 532186,
-   "sha256": "503acb79c469f20ec7dd81da453961311f7a2f6fe5595902a31534b29bf69a9b",
+   "bytes": 543136,
+   "sha256": "af119412c33d0523373bd9c08932eed3a94d744e28bdab9591420ebd53a81678",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ccr-msvia-federal",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ccr-msvia-federal/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ccr-msvia-federal.html",
-   "bytes": 531759,
-   "sha256": "d62c94424631a2a998ae0c8dd1cdbdaa46442c48373c7ce205d7aba720837f2b",
+   "bytes": 542709,
+   "sha256": "9e3641302647961c299136fa4a53d085f68daf0de7dff1cb1993fb212f30cd5e",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ccr-riosp-federal-2",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ccr-riosp-federal-2/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ccr-riosp-federal-2.html",
-   "bytes": 531858,
-   "sha256": "4a8948dc58ae421797db55b66777912f3cf89b68fb53b81d3258b13b0a91eef9",
+   "bytes": 542808,
+   "sha256": "e8ec6694524840f83c0ffdf34c2915000c31fad52123226f375a12c98ea946e8",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ccr-riosp-federal",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ccr-riosp-federal/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ccr-riosp-federal.html",
-   "bytes": 531827,
-   "sha256": "8be373087d9d4ec0180fcfaedc21ee59a6fc9a1d2819e415766ff23358180996",
+   "bytes": 542777,
+   "sha256": "4d4a0a9fa0daf9392ebf9f60b26f1319b688b2d6eb9e66607f302292ee81fd78",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ccr-rodoanel-oeste-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ccr-rodoanel-oeste-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ccr-rodoanel-oeste-estadual.html",
-   "bytes": 531812,
-   "sha256": "dc9895671cfcac4aa5c42003de2267c613b1b169c7546b2f5ab5c705f40badff",
+   "bytes": 542762,
+   "sha256": "368a7df07d16b1f65a2168b09076441f595741c62a887d946f82a352e0955f53",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ccr-spvias-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ccr-spvias-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ccr-spvias-estadual.html",
-   "bytes": 531915,
-   "sha256": "f2871a9f2dba0d254375383b6eb2fbb81fd7c57854bd1f4174469d786bdb135b",
+   "bytes": 542865,
+   "sha256": "ef3e57bb00f15b33adcb833622461baacfe8a7935561dbb4d5a75ef6a29fdf6c",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ccr-via-costeira-federal",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ccr-via-costeira-federal/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ccr-via-costeira-federal.html",
-   "bytes": 531831,
-   "sha256": "a69d63bbb00dc364278f45659e65b588953051d2683f3b6aa0f6682abbbc4312",
+   "bytes": 542781,
+   "sha256": "bfb0bbd6e6539af8e8edb71faf0d5c304a8a9f50ad891fcfdc7ff2fd3541559d",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ccr-viasul-federal",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ccr-viasul-federal/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ccr-viasul-federal.html",
-   "bytes": 531995,
-   "sha256": "61b6138aa5643b0e55b45851acbf5b0f078d87f490acb2e5d78d954d9cbb5bdc",
+   "bytes": 542945,
+   "sha256": "02bc24ffa1c08d8a8e53d4c6cceeedd22e20eb958d461478dc9c73b83fcf5444",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha cln-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/cln-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/cln-estadual.html",
-   "bytes": 531533,
-   "sha256": "ec2401ecfd5634cfa4f58210ea81489d714f1a4e868ccce349fadc9d683a544a",
+   "bytes": 542483,
+   "sha256": "b3df60b2eb297fc1cf9b157879e7e87fd78c2edba15ad21280cac34511217387",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ecovias-101-federal",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ecovias-101-federal/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ecovias-101-federal.html",
-   "bytes": 531868,
-   "sha256": "780d37d21f6a8a42af718fd915176fe28e0bed8fb447041d4f84e1d78dad75f1",
+   "bytes": 542818,
+   "sha256": "509900ed11c17c636169ef18ff0efea3e4832a741bf7d41321730d9337fe26bc",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ecovias-araguaia-federal",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ecovias-araguaia-federal/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ecovias-araguaia-federal.html",
-   "bytes": 532143,
-   "sha256": "aba13e5e219d9df4e9f66a7d059233a3fc4289897951408f58745e87046ac797",
+   "bytes": 543093,
+   "sha256": "9244051e5bd5b44dcb74cc548e5c48a4db5cffe24d139e53a204d0e22d3245f1",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ecovias-cerrado-federal",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ecovias-cerrado-federal/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ecovias-cerrado-federal.html",
-   "bytes": 531993,
-   "sha256": "78ab605b21f66583ee9dda35aa65cd29fb5a39382fd89387b23c257e1d3b7703",
+   "bytes": 542943,
+   "sha256": "805ea225ce522062a2ebc6a16e1911ae36661c2e1a24f6337a57f49f9b9c459b",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ecovias-imigrantes",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ecovias-imigrantes/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ecovias-imigrantes.html",
-   "bytes": 532579,
-   "sha256": "5cce584acf4442c1ed128010abdb96fe7f0de54e2d21c5184b6f8c57c0663d03",
+   "bytes": 543529,
+   "sha256": "46b0202da92309bdc0cf5260617f5261900143da2c4ab6c259ed1234686c4cbc",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ecovias-leste-paulista-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ecovias-leste-paulista-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ecovias-leste-paulista-estadual.html",
-   "bytes": 532370,
-   "sha256": "764767ebb62c8c1118b11fbe5ff9064c26422207cf0e0375b3203d80ba8e335c",
+   "bytes": 543320,
+   "sha256": "3b9bb5b4577f20e870844dd3a043322e10bcaa32271e75730cdda721aef403e2",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ecovias-minas-goias-federal-2",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ecovias-minas-goias-federal-2/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ecovias-minas-goias-federal-2.html",
-   "bytes": 532070,
-   "sha256": "35df1b9fd60b580bacca533e87a9cf6c66e9c150ddc5de69716692f905ccdca4",
+   "bytes": 543020,
+   "sha256": "f1af7d8ba6088a614c757e83b6dc82aecd42025eda3cc1364069f6149540c2ae",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ecovias-minas-goias-federal",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ecovias-minas-goias-federal/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ecovias-minas-goias-federal.html",
-   "bytes": 532051,
-   "sha256": "a3f3d1eb121b20b1fc25d2be2c7c5f12380192ed2b15b6fd101b74f363adaabe",
+   "bytes": 543001,
+   "sha256": "51fbff4f1fa8ca09af99dfd18a0c63b5601635129430d3d994b42f9f3148d4db",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ecovias-noroeste-paulista-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ecovias-noroeste-paulista-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ecovias-noroeste-paulista-estadual.html",
-   "bytes": 532322,
-   "sha256": "d5e629a224b27113901818e35002671a9b48857e5fbe1534cbdbc9df183cfa20",
+   "bytes": 543272,
+   "sha256": "ebf7da435df711929008b3aeb25565e08402de50ff15d7021de02821a48a5806",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ecovias-norte-minas-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ecovias-norte-minas-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ecovias-norte-minas-estadual.html",
-   "bytes": 532008,
-   "sha256": "1b1b060f1820931b9df1b0bf46fa046a44b4db6d2a2b8db6cfa0d0816085b63a",
+   "bytes": 542958,
+   "sha256": "07d5ea12c63bf73c056668d46b89747669fcb9a2307d14d5030b1b066e1f14a6",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ecovias-ponte-federal",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ecovias-ponte-federal/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ecovias-ponte-federal.html",
-   "bytes": 531944,
-   "sha256": "f829d2584c7645a51a73942f510d5c76b9caa3a4d7d113b5865f0602540972ab",
+   "bytes": 542894,
+   "sha256": "8ff48eac04a0b6de81ab625086583de66939316deaec2cee2389babd13f77845",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ecovias-raposo-castello",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ecovias-raposo-castello/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ecovias-raposo-castello.html",
-   "bytes": 532022,
-   "sha256": "d9e11d9954f5b948a063a99b09b1629aeb89d801838545a8fb4b78dc5d7211b5",
+   "bytes": 542972,
+   "sha256": "ef9f95139b086a96fe511f7f5bdbe4339957461e40ba7baf9b66adc612d78e0c",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ecovias-rio-minas-federal",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ecovias-rio-minas-federal/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ecovias-rio-minas-federal.html",
-   "bytes": 532422,
-   "sha256": "162d9bb807620c44b4b8daba5b6532559ed8595b984641f4ff054dbcf90fdcfb",
+   "bytes": 543372,
+   "sha256": "72711135ac459d2115391dd70652b60424798f995505e48195cb5741d5f44912",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha ecovias-sul-federal",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/ecovias-sul-federal/",
    "arquivo": "data/raw/estaduais/abcr/fichas/ecovias-sul-federal.html",
-   "bytes": 531743,
-   "sha256": "13a83e234bac3005e21f505130c54e424f8b794053ff5e6135916df132d4abb2",
+   "bytes": 542693,
+   "sha256": "97bbfb22bf4ac036289ad2aa11272779ae8e5400a58d0853698b59872793f39b",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha entrevias-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/entrevias-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/entrevias-estadual.html",
-   "bytes": 532262,
-   "sha256": "ea0bac5e42c01a1138969a956acc404ff662e3fd2024fd71a0cbab5f6d71c12b",
+   "bytes": 543368,
+   "sha256": "5ccce95307f677c0db13e0792d98975ecbd52c28fc75378d51169c28e6786b7c",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha epr-iguacu",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/epr-iguacu/",
    "arquivo": "data/raw/estaduais/abcr/fichas/epr-iguacu.html",
-   "bytes": 531207,
-   "sha256": "d641eaf63ceffaabd8b732486e1dead0dc9842cf0a1e185eddf9de3aa4267129",
+   "bytes": 542157,
+   "sha256": "beee1b4b98d92dc8132306b258616546eae1e678f1f0610f0a4665e59b08ff72",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha epr-litoral-pioneiro-federal",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/epr-litoral-pioneiro-federal/",
    "arquivo": "data/raw/estaduais/abcr/fichas/epr-litoral-pioneiro-federal.html",
-   "bytes": 531448,
-   "sha256": "2bfaa707c8ab440a70e93160d054c56d2ae0bd4a76b27fc73cff4b6b3bf02858",
+   "bytes": 542398,
+   "sha256": "bfbbe8aa02e95353062c3fef5ecd9c70b2752581e390851535da370b30431191",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha epr-parana",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/epr-parana/",
    "arquivo": "data/raw/estaduais/abcr/fichas/epr-parana.html",
-   "bytes": 532184,
-   "sha256": "b9524f6ab6dc8e41adcca4147c3e828c79273d306bc55b02f0f6c0cf8295af25",
+   "bytes": 543134,
+   "sha256": "5b09727ca4095b3b64dcf7cdca4362b2856a65f2cdf755e3096685b6829b5dc3",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha epr-sul-de-minas-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/epr-sul-de-minas-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/epr-sul-de-minas-estadual.html",
-   "bytes": 531491,
-   "sha256": "f4d5629fcfb84c35f8354e829f6c584f6d0b815f6ee4de345662039a77361baa",
+   "bytes": 542441,
+   "sha256": "3741498fd69467db9c25f7442098f6576f83e7379d45a569ce526cd19a4611ed",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha epr-triangulo-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/epr-triangulo-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/epr-triangulo-estadual.html",
-   "bytes": 531424,
-   "sha256": "8af316f1e139ebf7c28055db5d8114ac571715d1ce1b76e80ee2b8e9cb742a72",
+   "bytes": 542374,
+   "sha256": "8dc384564a702913ed4ac544e5a1fa82327134d37f4ac16325a9b66d564abd2b",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha epr-via-mineira-federal",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/epr-via-mineira-federal/",
    "arquivo": "data/raw/estaduais/abcr/fichas/epr-via-mineira-federal.html",
-   "bytes": 532389,
-   "sha256": "3859e30bc321f325f3ef4d6897ce617252155e3260a365602abd558fecff7987",
+   "bytes": 543339,
+   "sha256": "f743ad6e27ea2d140dec56005f9e5746e24589c368ede501d6956dada9cef0f4",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha epr-vias-do-cafe-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/epr-vias-do-cafe-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/epr-vias-do-cafe-estadual.html",
-   "bytes": 531151,
-   "sha256": "6462aa5a04c7322165ee75e14897afdd1a811ade802e53e084ab93edfb76c679",
+   "bytes": 542101,
+   "sha256": "15034f16631839ad5fbee0b88bd7c2cf1f630d68ce4bce15e003855ed184ac23",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha fernao-dias-2",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/fernao-dias-2/",
    "arquivo": "data/raw/estaduais/abcr/fichas/fernao-dias-2.html",
-   "bytes": 531592,
-   "sha256": "0969c73213da29a81a029f097b20b40f68df593a76167a4cca13be35fa974868",
+   "bytes": 542542,
+   "sha256": "9f829a108a0cd13c394e03894539a1b4821e61b564adf88b1236edbce06526bf",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha fernao-dias",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/fernao-dias/",
    "arquivo": "data/raw/estaduais/abcr/fichas/fernao-dias.html",
-   "bytes": 531563,
-   "sha256": "c23cfca654a31c4e72d40aa98a6110dae463db8b55de9277f062810717e89abf",
+   "bytes": 542513,
+   "sha256": "832e9e8ad3f28035b47488abc355f1f960860b197fffae5f1b78fefd2f874a16",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha fluminense",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/fluminense/",
    "arquivo": "data/raw/estaduais/abcr/fichas/fluminense.html",
-   "bytes": 531388,
-   "sha256": "ef22515a74cda1e11c33dfaed888352fa9b61fccb125b1272f7c491310fe49f1",
+   "bytes": 542338,
+   "sha256": "4528ee5b6df438dec7de3b970b7fa3ffec5e3417a0947b2717b4aabe988f9dfc",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha intervias",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/intervias/",
    "arquivo": "data/raw/estaduais/abcr/fichas/intervias.html",
-   "bytes": 532194,
-   "sha256": "fc9d18054e87f8e2881ea9a03a81c5523dc3998d2ba97a9e3197037e978de783",
+   "bytes": 543144,
+   "sha256": "4f5ed5677aebbd835c99a99c516048066dd586de339edb3bd33384e731ed8dc9",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha lamsa",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/lamsa/",
    "arquivo": "data/raw/estaduais/abcr/fichas/lamsa.html",
-   "bytes": 531272,
-   "sha256": "3956b6b9c57c3ab4ee01b59fa3ed7384142f135b6ead40a63be5bc7a720d9f20",
+   "bytes": 542222,
+   "sha256": "5147c237cc78cb4740b9201521e67d98df9471c623980f419d758f9afb193382",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha litoral-sul-2",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/litoral-sul-2/",
    "arquivo": "data/raw/estaduais/abcr/fichas/litoral-sul-2.html",
-   "bytes": 531674,
-   "sha256": "7a3c55f94923473da86e2420f8f5f5893c91737a28e6c56cac612e3d756c9a23",
+   "bytes": 542624,
+   "sha256": "b6b03881db2c1f8d438310a8d179034098e46cb8305132e0a9757b1dca725bcc",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha litoral-sul",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/litoral-sul/",
    "arquivo": "data/raw/estaduais/abcr/fichas/litoral-sul.html",
-   "bytes": 531542,
-   "sha256": "608a1391dc467865403f281e990a187cd53f277e0d994d01f01d99fc98de2065",
+   "bytes": 542492,
+   "sha256": "43080206dfa7feeb22aed0a904b1cb934c36c6678819b9466f6deebf7f67b9ca",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha nova-364-s-a",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/nova-364-s-a/",
    "arquivo": "data/raw/estaduais/abcr/fichas/nova-364-s-a.html",
-   "bytes": 531239,
-   "sha256": "b94a50a8c582dd566391e05e1adb45e2ca5e4a5bfce34809f79e844d63d86c37",
+   "bytes": 542213,
+   "sha256": "68465a7c3c364210cb867054414885d0e2b5d465a4cbdb6057e60a780b819fdd",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha nova-381-federal",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/nova-381-federal/",
    "arquivo": "data/raw/estaduais/abcr/fichas/nova-381-federal.html",
-   "bytes": 531208,
-   "sha256": "d77be57135ece3811533cef36f43d837e95e3ae5d59660fa8778046bb77ce979",
+   "bytes": 542182,
+   "sha256": "bfb5a7384ded1348b1c3affa0504163d1e9be7374262a0776cf909e0004c3c6b",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha nova-rota-do-oeste-federal",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/nova-rota-do-oeste-federal/",
    "arquivo": "data/raw/estaduais/abcr/fichas/nova-rota-do-oeste-federal.html",
-   "bytes": 531906,
-   "sha256": "ac49966280555c4362f6fd8e94e28e56d0fc767bfbc2c265dbbd941385a83f93",
+   "bytes": 542856,
+   "sha256": "26f3bef6515d084a22a9a3219bb093e20430fd9db371cceed7873de4cfa1516f",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha novo-litoral-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/novo-litoral-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/novo-litoral-estadual.html",
-   "bytes": 531584,
-   "sha256": "4162325227191e7fbc672d6e85687724385370616fd97a56980a5c2312a5f2df",
+   "bytes": 542534,
+   "sha256": "cb4c3167cf5db05702ac682218fb728ec00b58b6f9b09eb6fb73bb539c2d4146",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha planalto-sul-2",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/planalto-sul-2/",
    "arquivo": "data/raw/estaduais/abcr/fichas/planalto-sul-2.html",
-   "bytes": 531603,
-   "sha256": "d47a92d9d8ab38bfcff986f3569f9f322bcc5660737e56760c6360166a14e7ac",
+   "bytes": 542553,
+   "sha256": "4210bd872ac2e5e9b2bf4ae0a869319ea2efa907cb114f90e5abe60bfae4381e",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha planalto-sul",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/planalto-sul/",
    "arquivo": "data/raw/estaduais/abcr/fichas/planalto-sul.html",
-   "bytes": 531470,
-   "sha256": "e8e8df8aa98e319c3491230486841e6814b309af9358b18ee400e0aa0975925b",
+   "bytes": 542420,
+   "sha256": "aed3204dcdbce6574f3d6a10e9cb3e59357b12ab6732d48db42c81db60d33af3",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha pr-vias",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/pr-vias/",
    "arquivo": "data/raw/estaduais/abcr/fichas/pr-vias.html",
-   "bytes": 531268,
-   "sha256": "9a8505bb6fe37253f458cab213c1223829bc6d2d8096e5ba2a23acf26d8632cc",
+   "bytes": 542218,
+   "sha256": "4916ce3a061de2b6f7d3d0527778fa07e60ffd923f19ca750042f39ae4f73a98",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha regis-bittencourt-2",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/regis-bittencourt-2/",
    "arquivo": "data/raw/estaduais/abcr/fichas/regis-bittencourt-2.html",
-   "bytes": 531741,
-   "sha256": "d8d2fa17ae46abe5962f01d1cf6c07587e8196123b24f576d319a403af69107c",
+   "bytes": 542691,
+   "sha256": "ceec5d17266a3e4064255f27ff542219068e090a84aadb1331fd9f3df410ac96",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha regis-bittencourt",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/regis-bittencourt/",
    "arquivo": "data/raw/estaduais/abcr/fichas/regis-bittencourt.html",
-   "bytes": 531604,
-   "sha256": "c2041fbf995ac85eb729e9b58d938ae9a41a985b941627517089f933b5f691d4",
+   "bytes": 542554,
+   "sha256": "e716e2de8cb1890dc29dc1e7f3cd76b3957638af042b4da1eb3cfc6f23da0b56",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha renovias-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/renovias-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/renovias-estadual.html",
-   "bytes": 532133,
-   "sha256": "6c12d031c59192289440ffb4d56515f835d32fe8d0837037bdca124db061a8c1",
+   "bytes": 543083,
+   "sha256": "7420dde30b6e009da39283bb9cf6d04536a329fe35e1b595cc58c8ada43a4813",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha rodovia-do-aco-federal",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/rodovia-do-aco-federal/",
    "arquivo": "data/raw/estaduais/abcr/fichas/rodovia-do-aco-federal.html",
-   "bytes": 531607,
-   "sha256": "500c1ac69dfa509853cac63f200fcc03c389be1757100d6e183220911e143732",
+   "bytes": 542557,
+   "sha256": "c725938be2502491aeeae83005c1225d0653734215f20443ff5f674a4160d330",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha rota-116-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/rota-116-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/rota-116-estadual.html",
-   "bytes": 531091,
-   "sha256": "82ea628db4f5c52b9cce6d116d16969cf86d0f7c82c2454e057d5c9cf89fbd71",
+   "bytes": 542041,
+   "sha256": "fbe24c795a28e43bf01ddd2fc2ebe4d06868807df3e5d46127ec539d7fb6dfc5",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha rota-das-bandeiras-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/rota-das-bandeiras-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/rota-das-bandeiras-estadual.html",
-   "bytes": 532340,
-   "sha256": "6a38de31241df4c290c1102085a8af21c1e7edcebde0024e1783d4a43db7c99d",
+   "bytes": 543290,
+   "sha256": "b3ad6f122beae407d8bf368bd04f670e81eed2c8962662e5a3a2f11d415cb075",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha rota-de-santa-maria-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/rota-de-santa-maria-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/rota-de-santa-maria-estadual.html",
-   "bytes": 530843,
-   "sha256": "1afbf95893bbe928f4ca2376b95ac7d5e867b636303305810d09fd29c2937129",
+   "bytes": 541793,
+   "sha256": "f8c7b120a4b2807332dfcfef000be18a67a46d41858acace2996deb0279bb7c3",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha rota-do-atlantico-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/rota-do-atlantico-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/rota-do-atlantico-estadual.html",
-   "bytes": 531869,
-   "sha256": "e529968a63644ff05630fc991bc85d01e2f989479d6373804ec66677fa50395e",
+   "bytes": 542819,
+   "sha256": "27ca6c3f28dad78a49153784e7f7f90717d9eecc2f2a6ddb2008fa65de9aecf5",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha rota-dos-coqueiros-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/rota-dos-coqueiros-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/rota-dos-coqueiros-estadual.html",
-   "bytes": 531956,
-   "sha256": "f738b49e460ab2302d7b280d52fd796a1e5801f01aa95e8d009304a81639caa9",
+   "bytes": 542906,
+   "sha256": "3ade2305eb1e8449fc0b4305f27a09c7d0b1ca8805a2d7a7d9b6309fe522b0e6",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha rota-sorocabana-s-a",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/rota-sorocabana-s-a/",
    "arquivo": "data/raw/estaduais/abcr/fichas/rota-sorocabana-s-a.html",
-   "bytes": 531637,
-   "sha256": "d3db8e003652b4b3dd112364d926b3abb2f3442163cf2b2edbcd5188ea58ae9b",
+   "bytes": 542587,
+   "sha256": "7593fbee8a057d7802952462dbb49d96725e690b8c35ba171ca6ee1253de699f",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
+  },
+  {
+   "dominio": "estaduais",
+   "descricao": "ABCR — ficha rota-verde-goias-2",
+   "url": "https://melhoresrodovias.org.br/cadastro-concessiona/rota-verde-goias-2/",
+   "arquivo": "data/raw/estaduais/abcr/fichas/rota-verde-goias-2.html",
+   "bytes": 542620,
+   "sha256": "19076a0db0d62b12f1c7437a52219e2d93b741792bea39c9f335ad9047468d59",
+   "periodo": "2026",
+   "licenca": "Página pública ABCR",
+   "acesso": "2026-12-07"
+  },
+  {
+   "dominio": "estaduais",
+   "descricao": "ABCR — ficha rota-verde-goias",
+   "url": "https://melhoresrodovias.org.br/cadastro-concessiona/rota-verde-goias/",
+   "arquivo": "data/raw/estaduais/abcr/fichas/rota-verde-goias.html",
+   "bytes": 542149,
+   "sha256": "1f41b48a6517cb7de5d9d3d89002f0626f55bc5d95cd508659cfbbffc5059375",
+   "periodo": "2026",
+   "licenca": "Página pública ABCR",
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha spmar-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/spmar-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/spmar-estadual.html",
-   "bytes": 531613,
-   "sha256": "115b8e8fe7efe277590181736c71b74b3f4883f6bfb37a734b9fc3c17b249eb8",
+   "bytes": 542563,
+   "sha256": "211fac9ed3b2833a4e987a4ca8a001af210cb70aa5dd620febe62db2860bd5d6",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha tamoios-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/tamoios-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/tamoios-estadual.html",
-   "bytes": 531522,
-   "sha256": "98bd7107c2578b2346ee235cea85440d6edb65ba6715c7d020aad043656f262e",
+   "bytes": 542472,
+   "sha256": "43e08e7ae117beb983f92f3220038ab5d7ca46299ae9c7376e2a51e4a51ca34b",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha via-brasil-federal",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/via-brasil-federal/",
    "arquivo": "data/raw/estaduais/abcr/fichas/via-brasil-federal.html",
-   "bytes": 531824,
-   "sha256": "ffe832613ed0d34ffabda6b7858db1c66c2caf250ba0aa018e85c4d0eb6ae49f",
+   "bytes": 542774,
+   "sha256": "82aefd53f7dd9df596dea177fd6ba3911ff5ea5a3acf9257e1cdb79314e035d0",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha via-colinas-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/via-colinas-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/via-colinas-estadual.html",
-   "bytes": 532257,
-   "sha256": "50997bed48cb655705bfddc22e694611594d36ab1674ba44c6e76e124f4ccbdf",
+   "bytes": 543207,
+   "sha256": "59ab64f5c78727c1f5f846ac7b59509a9779a0cfe60b033af6d338a0a11c18cb",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha via-cristais-federal",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/via-cristais-federal/",
    "arquivo": "data/raw/estaduais/abcr/fichas/via-cristais-federal.html",
-   "bytes": 531317,
-   "sha256": "686509da568c710d4c9e3a890839e9cd13cacd5da742cefea5d014ff342fcb10",
+   "bytes": 542267,
+   "sha256": "5aaaae3038f946fd4660ee531ae0f4fc5164e12114cf655bd3db3b94e9e2c6ed",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha via-nascentes-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/via-nascentes-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/via-nascentes-estadual.html",
-   "bytes": 532473,
-   "sha256": "9f42e7506217e2aaa47d4f3d427a8335e25533676a100b7c8d0a185e58d79848",
+   "bytes": 543423,
+   "sha256": "a77785f60c144ef364d9b9fee94ac2a06cf0e5c9872f554d935e270ea36634ad",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha via-sp-serra-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/via-sp-serra-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/via-sp-serra-estadual.html",
-   "bytes": 531947,
-   "sha256": "206fd60021be36d2e85ac8ecc4ec8366045308c2b08bd4fe7001ff25d445ee58",
+   "bytes": 542897,
+   "sha256": "3e8a02707010c1a5c98a5e097986d387983fca30613427ea3be6cfb62ed4bfea",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha vialagos-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/vialagos-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/vialagos-estadual.html",
-   "bytes": 531543,
-   "sha256": "cf07a4b57973a83940a381a30aa8955e0f23f58c363e688412022dcbf3e41702",
+   "bytes": 542493,
+   "sha256": "22d89a9ccf94aea5972e1aef132a564180b780b9b7e54fdc6bc169e0cc6d6712",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha viapaulista",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/viapaulista/",
    "arquivo": "data/raw/estaduais/abcr/fichas/viapaulista.html",
-   "bytes": 531382,
-   "sha256": "e3feeba5ec6bbd914956b59a1ad0bef7620a0e1c2cad0127982d82f48103ca9a",
+   "bytes": 542332,
+   "sha256": "f5df3e605cd8f757c64e40d091ab42ee554c9f739b6fcf7d5216e10b5370334b",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha viario-municipal",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/viario-municipal/",
    "arquivo": "data/raw/estaduais/abcr/fichas/viario-municipal.html",
-   "bytes": 531681,
-   "sha256": "8699a953b6e0d380fff62696f92c67ec14953c60ab9a9047146b28a927ea6b52",
+   "bytes": 542631,
+   "sha256": "94c6b6566362deae7acff0210de0abd7058144d2fe892c8c520f31a446fd01df",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — ficha viarondon-estadual",
    "url": "https://melhoresrodovias.org.br/cadastro-concessiona/viarondon-estadual/",
    "arquivo": "data/raw/estaduais/abcr/fichas/viarondon-estadual.html",
-   "bytes": 531529,
-   "sha256": "55eaad769b4619a672a24339486b8fb6d2af9fdb9fbf9ff0ad5bc3e7415f7a4c",
+   "bytes": 542479,
+   "sha256": "bcb71c3950869d5a0404c4529f582a72f43fc7cd98bd32363050eb5ee5b7ccf3",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
@@ -2059,43 +2147,43 @@
    "url": "https://melhoresrodovias.org.br/wp-json/wp/v2/atuacao?per_page=100",
    "arquivo": "data/raw/estaduais/abcr/tax_atuacao.json",
    "bytes": 13467,
-   "sha256": "33256a570421c29c538ea61812c28da2ad0e97aec870fb641734e0a5f1a082f0",
+   "sha256": "161b3168d6a89a6d43e61d306507a6a60ff2b5ef5d205fcd7b29a84d29310c26",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — taxonomia categoria",
    "url": "https://melhoresrodovias.org.br/wp-json/wp/v2/categoria?per_page=100",
    "arquivo": "data/raw/estaduais/abcr/tax_categoria.json",
-   "bytes": 36456,
-   "sha256": "70e82539ef58fbbc2e2ec3dc4792952b5c0954a6758de985e78c14b6e814f89b",
+   "bytes": 41098,
+   "sha256": "1357e40b1b96215571e35a46868b017fe722bb1548fc09ad5b1d5c0deceafd3f",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ABCR — taxonomia estado",
    "url": "https://melhoresrodovias.org.br/wp-json/wp/v2/estado?per_page=100",
    "arquivo": "data/raw/estaduais/abcr/tax_estado.json",
-   "bytes": 63734,
-   "sha256": "c85a8c6dc05012a325d1005a469b59f7c06c22f7465f54bc34df82c023f544fe",
+   "bytes": 63735,
+   "sha256": "d1e130b59ab9279ecbefebb68c243058aad7ce6df1be88eda34ef8f160f8282d",
    "periodo": "2026",
    "licenca": "Página pública ABCR",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "AGERGS — rodovias concedidas",
    "url": "https://agergs.rs.gov.br/rodovias-concedidas",
    "arquivo": "data/raw/estaduais/agergs/rodovias-concedidas.html",
-   "bytes": 120120,
-   "sha256": "28fc10440ec113edb87a19ce38c775eed1d4632a2fb4571ca0b5bac5731d1a4b",
+   "bytes": 120735,
+   "sha256": "ea85c4082001afc03ad7a59b5049a423dce251378fb95fee99d1f243f227daef",
    "periodo": "2026",
    "licenca": "Página pública do regulador estadual",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
@@ -2366,110 +2454,110 @@
    "descricao": "ARTESP — ficha da concessionária arteris-intervias",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/arteris-intervias",
    "arquivo": "data/raw/estaduais/artesp/fichas/arteris-intervias.html",
-   "bytes": 138525,
-   "sha256": "1784549c989e5538ef097be0ac564d641029c0ba1d862a3fd50925996223bf3b",
+   "bytes": 141971,
+   "sha256": "dbfccf6afdf2abf0d3cdfcee0fef253263c7b5c1b30688dc07c1be6dc0b66b11",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária autoban",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/autoban",
    "arquivo": "data/raw/estaduais/artesp/fichas/autoban.html",
-   "bytes": 144527,
-   "sha256": "c492a67e2a7a88370da20c4eae955d11b82829d5c9a706ddbc656ad309a060e1",
+   "bytes": 147166,
+   "sha256": "5cff5229a66901ddea8fdc2013f0ac2c6d494b0b0deaf1f5f3d479ac720c3610",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária cart",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/cart",
    "arquivo": "data/raw/estaduais/artesp/fichas/cart.html",
-   "bytes": 108886,
-   "sha256": "07edf7cf7da5e9afc2d84a0cf3d4715e25cd8e54e864ed0e95ef23a71c5f49bc",
+   "bytes": 108984,
+   "sha256": "821f15168cd6abdfb7d2b82186302fc52c83a8c9831ec9639dd4ddd5fb2badb0",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária cnl",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/cnl",
    "arquivo": "data/raw/estaduais/artesp/fichas/cnl.html",
-   "bytes": 110473,
-   "sha256": "fa38f809c6c5f9d247522e57ef840e179e0cdd40c78c5602bae64d47ce740058",
+   "bytes": 110597,
+   "sha256": "35d342ef332ebf268bc0983c388793f515a1da3f2a40fa78f52fbfe2a971d867",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária ecovias-imigrantes",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/ecovias-imigrantes",
    "arquivo": "data/raw/estaduais/artesp/fichas/ecovias-imigrantes.html",
-   "bytes": 139106,
-   "sha256": "89dafa64863a030eb0c9e7f4cc8b2415173ea01f27de8a113ac9f23ef4ef0b6a",
+   "bytes": 142109,
+   "sha256": "21b000971786557f82c2a76d2c93bad4076b98753ff39c571c7e6f393c5d1bf0",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária ecovias-leste",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/ecovias-leste",
    "arquivo": "data/raw/estaduais/artesp/fichas/ecovias-leste.html",
-   "bytes": 111890,
-   "sha256": "215c8eb09e83694258026569e9fac5406dab6cce9daf9ce084cb254caa51a5fe",
+   "bytes": 112107,
+   "sha256": "a072a62ed129d7f0e6c7c9dfa7d916d7dee06ebf560eb03c505aad31eb95a539",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária ecovias-noroeste",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/ecovias-noroeste",
    "arquivo": "data/raw/estaduais/artesp/fichas/ecovias-noroeste.html",
-   "bytes": 106555,
-   "sha256": "c6859cec0b2f3a22a8350bf30bfb0106d5f5446421c0a235102fe2012d353d52",
+   "bytes": 106484,
+   "sha256": "a1a4c125d5fdc4ad73c593c457e2143599acc80a2f9574665eb1d65d4dd7f7e0",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária ecovias-raposo-castello",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/ecovias-raposo-castello",
    "arquivo": "data/raw/estaduais/artesp/fichas/ecovias-raposo-castello.html",
-   "bytes": 109322,
-   "sha256": "6c7e552b6cef410e7caf6ff2421558d2d1a70ee1f53c774f9ed523441d2e786e",
+   "bytes": 109337,
+   "sha256": "00f82f97ffc237ad57abe12220b70fb4c3dc7897ccfc5bd242e6d92ea6ae834e",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária eixo-sp",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/eixo-sp",
    "arquivo": "data/raw/estaduais/artesp/fichas/eixo-sp.html",
-   "bytes": 111591,
-   "sha256": "3f26f2d8be4a074a28e8ce9385dfbf31b68d099b511e8a2aeed8654f2ee1a7c7",
+   "bytes": 111664,
+   "sha256": "d753454d370f1dfef06fb7c4e701ec64426f465379f14761fe38ae954b97f732",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária entrevias",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/entrevias",
    "arquivo": "data/raw/estaduais/artesp/fichas/entrevias.html",
-   "bytes": 111937,
-   "sha256": "81d5d2d550441da183cde5581680887a2bd366dfb233f040a5dfbffbcb1e9482",
+   "bytes": 112104,
+   "sha256": "2df8bee18eed65cfbf2c4f63908bea2916b965a4120d600cec97ff1a656681a1",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
@@ -2487,165 +2575,165 @@
    "descricao": "ARTESP — ficha da concessionária renovias",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/renovias",
    "arquivo": "data/raw/estaduais/artesp/fichas/renovias.html",
-   "bytes": 144859,
-   "sha256": "992ff201b63eedcd48e800d6a5ffc58cbdae2da12b5d7387f3fcc91498f9c059",
+   "bytes": 147514,
+   "sha256": "994672479d649ac5577d6dc35ed813f1da53103efc889ad00d6a0625070247f7",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária rodoanel-oeste",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/rodoanel-oeste",
    "arquivo": "data/raw/estaduais/artesp/fichas/rodoanel-oeste.html",
-   "bytes": 107893,
-   "sha256": "0b2cd5e15f958d2032628a2ff1776f19d47d2db81d33f7948d457d5a8ab14427",
+   "bytes": 107971,
+   "sha256": "677ec87057abf999ca63002996c853e2526683e7c56b8670799e3bbcb7415375",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária rodovias-tiete",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/rodovias-tiete",
    "arquivo": "data/raw/estaduais/artesp/fichas/rodovias-tiete.html",
-   "bytes": 109019,
-   "sha256": "d0c0b7f8e95a76e930f516b50d00f71560a919dfe884fc8059328e4c1e30058f",
+   "bytes": 109001,
+   "sha256": "f759f2c0f6f51c1e4e1a6cf0171e9a3830fa4e3637191300b3e6bed66302672a",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária rota-bandeiras",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/rota-bandeiras",
    "arquivo": "data/raw/estaduais/artesp/fichas/rota-bandeiras.html",
-   "bytes": 112988,
-   "sha256": "fb9834776b966f85589c44d77449feb37e0ff96949e6b8c40c273c275dd2ddb8",
+   "bytes": 113309,
+   "sha256": "265f7d16fea5de546bb5d8ef950c67306d9e08d110fd33eee61016faba386052",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária rota-mogiana",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/rota-mogiana",
    "arquivo": "data/raw/estaduais/artesp/fichas/rota-mogiana.html",
-   "bytes": 133266,
-   "sha256": "0110a093aca95db2645440261ad8063d4614ea84eb6027f777f2d7adb21a1571",
+   "bytes": 133365,
+   "sha256": "5fe4e6ba8a0767b2b59e03f136df61c832a5818604224a73e7a72aedb5d7cb5a",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária rota-sorocabana",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/rota-sorocabana",
    "arquivo": "data/raw/estaduais/artesp/fichas/rota-sorocabana.html",
-   "bytes": 111880,
-   "sha256": "3fb94d56ea7edc8506ee58afd7045854954ea127046d988ba8a8244a85ab01a1",
+   "bytes": 112054,
+   "sha256": "62df9b7c79fcb84b0d165c55c57a87eed465a43b42ad18349c783acbc2dcb321",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária spmar",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/spmar",
    "arquivo": "data/raw/estaduais/artesp/fichas/spmar.html",
-   "bytes": 109039,
-   "sha256": "db755411d7c9e6095552e3eb1310f20129ae405d31dd56c91e60b77de0c5bee9",
+   "bytes": 109159,
+   "sha256": "9f17501315b207bde1c6f8fcc8e042841c7cc31ee1392510583593e613d7fd5f",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária spserra",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/spserra",
    "arquivo": "data/raw/estaduais/artesp/fichas/spserra.html",
-   "bytes": 106525,
-   "sha256": "50c1739023ad8d5b98753658e351d68171370ffd5c8eb9cab7515f97560e39b0",
+   "bytes": 106502,
+   "sha256": "626d2bedb39b862c81c99b687914084ddb26ddf856cb9d345bceaa48162c096b",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária spvias",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/spvias",
    "arquivo": "data/raw/estaduais/artesp/fichas/spvias.html",
-   "bytes": 109338,
-   "sha256": "da5ff2a84f56eb9774302f1ead61c21d8e6d2b38cafe2f640c2cf86940ed09dd",
+   "bytes": 109537,
+   "sha256": "dd7938444f8684cf3aa38add5503be82ee93d94a62c5e5a51ce99109a870f38a",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária tamoios",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/tamoios",
    "arquivo": "data/raw/estaduais/artesp/fichas/tamoios.html",
-   "bytes": 130406,
-   "sha256": "9f77e388a367c7bf469812f46a5b9cd1b4c500d9c1c35e256ff8bc8e077c7ce2",
+   "bytes": 131659,
+   "sha256": "773c5a5170d868a349dab87b52765ac803d62953abe18cb3350406a4e9c3c45a",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária tebe",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/tebe",
    "arquivo": "data/raw/estaduais/artesp/fichas/tebe.html",
-   "bytes": 98183,
-   "sha256": "ae6ce0a741932082719843e5ff1aefc86efe8c38305dbd23d89b53cd51445b6d",
+   "bytes": 98205,
+   "sha256": "9530b1b97ef1f242e8de5554efa01c813e130ec8103077395c28bba0f6b5e19b",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária via-colinas",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/via-colinas",
    "arquivo": "data/raw/estaduais/artesp/fichas/via-colinas.html",
-   "bytes": 148373,
-   "sha256": "e6eb982ba430d393cf809e4e4af6be0b24f54f37db27821d1edb9af22fda9e38",
+   "bytes": 150819,
+   "sha256": "0ee5324798925da3d54788d69898c62271503cf997ec17cce7db9fdd809bbe72",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária via-raposo",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/via-raposo",
    "arquivo": "data/raw/estaduais/artesp/fichas/via-raposo.html",
-   "bytes": 113402,
-   "sha256": "b2b9eb4f027a8018aea170902ebaf0e7190c7f293c9e894cbc71153acd0d3256",
+   "bytes": 113271,
+   "sha256": "eab80ab2f8cb006cf0c5e35394e89fe59197c5c3c4896205eee857c2eda2c454",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária viapaulista",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/viapaulista",
    "arquivo": "data/raw/estaduais/artesp/fichas/viapaulista.html",
-   "bytes": 111904,
-   "sha256": "44254e4af9f6465d953f8904d5cfd8d2757fcef49697cd2ddb52f119bc0a4454",
+   "bytes": 111982,
+   "sha256": "887c4a71e8aff2e24f290b5ccfaacb04557449985453ff5e20f9b88454348297",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
    "descricao": "ARTESP — ficha da concessionária viarondon",
    "url": "https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/concessionarias/viarondon",
    "arquivo": "data/raw/estaduais/artesp/fichas/viarondon.html",
-   "bytes": 116277,
-   "sha256": "4f7537639807f686b38d649385c014f4f850cae9da9c1e46b364631562574821",
+   "bytes": 116927,
+   "sha256": "c2a088cabfc61b3bf54f63fb5bec0e57aaa3d5ae6879483df9713517923c316e",
    "periodo": "2026",
    "licenca": "Página pública ARTESP",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "estaduais",
@@ -2817,22 +2905,22 @@
    "descricao": "Ager-MT — rodovias pedagiadas",
    "url": "https://www.ager.mt.gov.br/rodovias-pedagiadas",
    "arquivo": "data/raw/estaduais/mt/ager_rodovias_pedagiadas.html",
-   "bytes": 189361,
-   "sha256": "dda6c3bd3f65b88ea14c1e76471ac1b283e4fffa8d5a9cf67e53cb27076c3dde",
+   "bytes": 190105,
+   "sha256": "5ae6fd820d151d61ddc7868bd49c0e9f8cd945fb48acb82a38fb337d6d0c859d",
    "periodo": "2026",
    "licenca": "Página pública do regulador estadual",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "ida",
    "descricao": "ANBIMA, IDA: resultado diário dos quatro subíndices (dias baixados)",
    "url": "https://www.anbima.com.br/informacoes/ida/IDA_down.asp",
    "arquivo": "data/raw/ida/cache.json",
-   "bytes": 86949,
-   "sha256": "5dd7db21c3336b41c461df7acad2cf4b4b6dc61504667eededc53884cfac806c",
-   "periodo": "09/11/2026 a 16/11/2026",
+   "bytes": 86603,
+   "sha256": "8db6ab7024628a7c88f9574e91e0ff4847a7eb7224fc704cf50b750852835fca",
+   "periodo": "27/11/2026 a 04/12/2026",
    "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "ida",
@@ -2869,6 +2957,17 @@
   },
   {
    "dominio": "ida",
+   "descricao": "ANBIMA, IDA: carteira teórica do IDA-DI em 04/12/2026",
+   "url": "https://www.anbima.com.br/informacoes/ida/IDA_down.asp",
+   "arquivo": "data/raw/ida/carteira_DI_2026-12-04.csv",
+   "bytes": 59769,
+   "sha256": "be24bf2d99cfb3cc092b7be48ce2780e5f8e4319b6634f975c288e0b4885c0b6",
+   "periodo": "04/12/2026",
+   "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+   "acesso": "2026-12-07"
+  },
+  {
+   "dominio": "ida",
    "descricao": "ANBIMA, IDA: carteira teórica do IDA-Geral em 22/10/2026",
    "url": "https://www.anbima.com.br/informacoes/ida/IDA_down.asp",
    "arquivo": "data/raw/ida/carteira_GERAL_2026-10-22.csv",
@@ -2899,6 +2998,17 @@
    "periodo": "16/11/2026",
    "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
    "acesso": "2026-11-17"
+  },
+  {
+   "dominio": "ida",
+   "descricao": "ANBIMA, IDA: carteira teórica do IDA-Geral em 04/12/2026",
+   "url": "https://www.anbima.com.br/informacoes/ida/IDA_down.asp",
+   "arquivo": "data/raw/ida/carteira_GERAL_2026-12-04.csv",
+   "bytes": 132648,
+   "sha256": "5f3fbde8692bbe2dbf8dffb9f1ec5215027b801c523045f62bcaaa4ba14ae38d",
+   "periodo": "04/12/2026",
+   "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "ida",
@@ -2935,6 +3045,17 @@
   },
   {
    "dominio": "ida",
+   "descricao": "ANBIMA, IDA: carteira teórica do IDA-IPCA em 04/12/2026",
+   "url": "https://www.anbima.com.br/informacoes/ida/IDA_down.asp",
+   "arquivo": "data/raw/ida/carteira_IPCA_2026-12-04.csv",
+   "bytes": 71176,
+   "sha256": "dc7a81bda9751be7abbf1ea6082c2f6a233cb94337227b928293cad89d640875",
+   "periodo": "04/12/2026",
+   "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+   "acesso": "2026-12-07"
+  },
+  {
+   "dominio": "ida",
    "descricao": "ANBIMA, IDA: carteira teórica do IDA-IPCA Infraestrutura em 22/10/2026",
    "url": "https://www.anbima.com.br/informacoes/ida/IDA_down.asp",
    "arquivo": "data/raw/ida/carteira_IPCA_INFRAESTRUTURA_2026-10-22.csv",
@@ -2965,6 +3086,17 @@
    "periodo": "16/11/2026",
    "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
    "acesso": "2026-11-17"
+  },
+  {
+   "dominio": "ida",
+   "descricao": "ANBIMA, IDA: carteira teórica do IDA-IPCA Infraestrutura em 04/12/2026",
+   "url": "https://www.anbima.com.br/informacoes/ida/IDA_down.asp",
+   "arquivo": "data/raw/ida/carteira_IPCA_INFRAESTRUTURA_2026-12-04.csv",
+   "bytes": 68931,
+   "sha256": "f7c9e5dab3e8c331b86735efb23c97c24cb668b839de27339d20d529ff24b22f",
+   "periodo": "04/12/2026",
+   "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "idex",
@@ -3147,33 +3279,33 @@
    "descricao": "BNDES Hub de Projetos: lista de 162 projetos (13 rodoviários)",
    "url": "https://hubdeprojetos.bndes.gov.br/cms/projetos?__locale=pt",
    "arquivo": "data/raw/pipeline/bndes/hub_projetos.json",
-   "bytes": 696619,
-   "sha256": "c7567e5504962feaf52a5983b181fe69278fd22307010632386eb01da81ccc04",
+   "bytes": 704198,
+   "sha256": "194c23d47caac9d66f83b786628a513d5c8e3b45c6d9d47d70c67ff54ca43dd4",
    "periodo": "out/2026",
    "licenca": "Informação pública",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "pipeline",
    "descricao": "MT: Concessões Rodoviárias 2026 (API Plone)",
    "url": "https://www.gov.br/transportes/++api++/pt-br/assuntos/concessoes/concessoes-rodoviarias-2026",
    "arquivo": "data/raw/pipeline/mt_api_2026.json",
-   "bytes": 88200,
-   "sha256": "850c48df417a73cd3ed02e68ab887801b8ce41b7e109a34d648b2f611352f8b0",
+   "bytes": 88005,
+   "sha256": "7afd61d5be07d82c379012c27950dfc793aaea5fee0c26666144eab4e81d3499",
    "periodo": "18/10/2026",
    "licenca": "Informação pública",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "pipeline",
    "descricao": "MT: Concessões Rodoviárias 2027 (API Plone)",
    "url": "https://www.gov.br/transportes/++api++/pt-br/assuntos/concessoes/concessoes-rodoviarias-2027",
    "arquivo": "data/raw/pipeline/mt_api_2027.json",
-   "bytes": 73809,
-   "sha256": "3e04048a33d966841073596fa6f3ba3acadbd864dc58b7b2cba92a82e19a664d",
+   "bytes": 73804,
+   "sha256": "7125fa075eff7813178c457c282adaa9b2b035aa433e1fa0f4e18f2cb8c2e9bc",
    "periodo": "18/10/2026",
    "licenca": "Informação pública",
-   "acesso": "2026-11-17"
+   "acesso": "2026-12-07"
   },
   {
    "dominio": "pipeline",
