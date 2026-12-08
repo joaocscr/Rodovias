@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from roadshow import build_conc, cobertura_markdown, conc_da_base  # noqa: E402
+from roadshow import atualiza_entidades, build_conc, cobertura_markdown, conc_da_base  # noqa: E402
 from snv import build_payload, check_group_consistency, group_physical, load_records  # noqa: E402
 from verificacao import aplicar, carregar, carregar_aliases, carregar_consorcios, relatorio_markdown, validar  # noqa: E402
 
@@ -138,6 +138,22 @@ def build_from_base(base_dir, out, intel=None, roadshow_dir=ROADSHOW):
     return size
 
 
+def sincroniza_base(base_dir=BASE, roadshow_dir=ROADSHOW):
+    """Grava em `conc.json` da base congelada os campos curados de entidades.json e estudos_pos2027.json (estado,
+    datas, textos), com o recorte no SNV que a base já tem, como o --shp os gravaria. Serve para depois de editar uma
+    concessão (README, roteiro 3): a releitura volta a não mudar nada. Entidade nova ou removida: ValueError pedindo
+    --shp (o recorte não se faz sem o shapefile)."""
+    p = Path(base_dir) / "conc.json"
+    base = json.loads(p.read_text(encoding="utf-8"))
+    payload = json.loads((Path(base_dir) / "snv.json").read_text(encoding="utf-8"))
+    novo = atualiza_entidades(base, roadshow_dir, payload)
+    mudou = [e["id"] for a, e in zip(base["entidades"], novo["entidades"]) if a != e]
+    for k in ("entidades", "estudos", "estados", "snvOnly", "edicaoRoadshow"):
+        base[k] = novo[k]
+    p.write_text(json.dumps(base, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return mudou
+
+
 def build(shp, out, tol, rascunho=False):
     records = load_records(shp)
     groups = group_physical(records)
@@ -187,8 +203,16 @@ def main():
     ap.add_argument("--out", default=str(ROOT / "mapa-rodovias.html"))
     ap.add_argument("--tol", type=float, default=0.0001)
     ap.add_argument("--rascunho", action="store_true", help="não falha por recorte incompleto (desenvolvimento)")
+    ap.add_argument("--sincronizar-base", action="store_true",
+                    help="grava na base congelada os campos curados de data/roadshow/entidades.json (sem gerar o HTML)")
     args = ap.parse_args()
-    if args.shp:
+    if args.sincronizar_base:
+        try:
+            mudou = sincroniza_base()
+        except ValueError as e:
+            sys.exit(f"Falha: {e}")
+        print(f"base sincronizada: {', '.join(mudou) or 'nenhuma entidade mudou'}")
+    elif args.shp:
         build(args.shp, args.out, args.tol, args.rascunho)
     else:
         build_from_base(BASE, args.out)

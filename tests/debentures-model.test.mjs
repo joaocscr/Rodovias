@@ -422,7 +422,7 @@ test('dispersao: a nota diz quantos papéis ficaram de fora (no filtro escolhido
 
 test('dispersao: bloco ausente, vazio ou com ponto inválido não quebra nem entra no gráfico', () => {
   for (const b of [undefined, null, {}, { dispersao: null }, { dispersao: { pontos: [] } }]) {
-    assert.deepEqual(D.dispersao(b, 'todos'), { pontos: [], subsetores: [], nota: '', data: null });
+    assert.deepEqual(D.dispersao(b, 'todos'), { pontos: [], subsetores: [], nota: '', data: null, dataCurva: null });
   }
   const ruim = { dispersao: { data: '2026-10-22', excluidos: 0, pontos: [ponto('A', 'rodovias', 4, 7, 1), ponto('B', 'rodovias', null, 7, 1), ponto('C', 'rodovias', 4, 7, NaN), ponto('D', 'rodovias', 4, 7, null)] } };
   assert.deepEqual(D.dispersao(ruim).pontos.map(p => p.ticker), ['A']);
@@ -432,6 +432,11 @@ test('dispersao: a data e a fonte vêm dos dados', () => {
   assert.equal(D.dispersao(blocoDisp).data, '2026-10-22');
   assert.equal(D.fonteDispersao(blocoDisp), 'Corretoras BTG e XP, telas de 22/10/2026; ANBIMA, taxas indicativas das NTN-B de 22/10/2026');
   assert.equal(D.fonteDispersao({}), '—');
+  // a curva do dia da tela ainda não saiu: a fonte diz o dia da curva usada, e o modelo a entrega para o subtítulo
+  const antes = { ...blocoDisp, dispersao: { ...blocoDisp.dispersao, data_curva: '2026-10-21' } };
+  assert.equal(D.fonteDispersao(antes), 'Corretoras BTG e XP, telas de 22/10/2026; ANBIMA, taxas indicativas das NTN-B de 21/10/2026');
+  assert.equal(D.dispersao(antes).dataCurva, '2026-10-21');
+  assert.equal(D.dispersao(blocoDisp).dataCurva, null, 'curva do próprio dia da tela (ou bloco antigo, sem o campo): nada a avisar');
 });
 
 test('filtros de subsetor: uma só lista de [id, rótulo], na ordem da tela', () => {

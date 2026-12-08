@@ -31,10 +31,11 @@ def test_contagens():
     assert sorted(x["linha_p5"] for x in e if x.get("linha_p5")) == list(range(1, 40))
     prog = [x for x in e if x["ano_programa"]]
     assert Counter(x["ano_programa"] for x in prog) == {2023: 2, 2024: 7, 2025: 13, 2026: 7, 2027: 11}
+    # a Rota Arco Norte saiu de "agendado2026" para "programa" com o leilão de 12/11/2026 (atas da ANTT, verificacao.json)
     assert {x["id"] for x in e if x["estado"] == "agendado2026"} == {
-        "rota-arco-norte", "rota-do-pequi", "rota-agro-central", "rota-2-de-julho"}
+        "rota-do-pequi", "rota-agro-central", "rota-2-de-julho"}
     assert sum(1 for x in e if x["estado"] == "projeto2027") == 11
-    assert sum(1 for x in e if x["estado"] == "programa") == 25
+    assert sum(1 for x in e if x["estado"] == "programa") == 26
     assert len(load_json("estudos_pos2027.json")) == 27
 
 

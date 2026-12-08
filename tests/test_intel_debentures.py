@@ -254,7 +254,7 @@ def _tela(origem, ticker, duration, taxa, data="2026-10-22", indexador="IPCA+", 
 def test_dispersao_calcula_o_spread_a_mao_com_a_curva_do_dia_da_tela():
     d = deb.dispersao([_tela("BTG", "AAA11", 4.1, 7.0)], [_emi("AAA11")], CURVA_DISP)
     esperado = 7.0 - _ntnb("2032-05-15", [("2030-08-15", 6.0), ("2035-05-15", 6.5)])
-    assert d["data"] == "2026-10-22" and d["excluidos"] == 0
+    assert d["data"] == d["data_curva"] == "2026-10-22" and d["excluidos"] == 0
     assert d["pontos"] == [{"ticker": "AAA11", "emissor": "Emissor AAA11", "subsetor": "rodovias", "duration_anos": 4.1,
                             "taxa_indicativa": 7.0, "spread": round(esperado, 4)}]
     assert round(esperado, 4) == pytest.approx(7.0 - (6.0 + 0.5 * 639 / 1734), abs=1e-4)   # 639 de 1.734 dias entre os vértices
@@ -296,17 +296,25 @@ def test_dispersao_so_ipca():
     assert d["excluidos"] == 0          # quem não é IPCA+ nunca esteve no gráfico: não conta como excluído
 
 
-def test_dispersao_usa_a_curva_do_dia_da_tela_e_sem_curva_nao_ha_ponto():
+def test_dispersao_usa_a_curva_do_dia_da_tela_ou_a_ultima_publicada():
+    """A curva é a do dia da tela; enquanto a ANBIMA não a publica (sai à noite), vale a última publicada até 7 dias antes,
+    e o bloco diz de que dia ela é (`data_curva`)."""
     telas = [_tela("BTG", "AAA11", 4.0, 7.0), _tela("XP", "BBB11", 3.0, 7.0, data=None)]
     emis = [_emi("AAA11"), _emi("BBB11")]
-    d = deb.dispersao(telas, emis, {"2026-10-21": CURVA_DISP["2026-10-22"]})        # a curva existe, mas é de outro dia
-    assert d["pontos"] == [] and d["excluidos"] == 2 and d["data"] == "2026-10-22"
+    d = deb.dispersao(telas, emis, {"2026-10-21": CURVA_DISP["2026-10-22"]})        # a do dia 22 ainda não saiu
+    assert [p["ticker"] for p in d["pontos"]] == ["AAA11", "BBB11"] and d["excluidos"] == 0
+    assert (d["data"], d["data_curva"]) == ("2026-10-22", "2026-10-21")
     # a tela XP traz só a hora: vale a data da tela BTG
     d = deb.dispersao(telas, emis, CURVA_DISP)
-    assert [p["ticker"] for p in d["pontos"]] == ["AAA11", "BBB11"]
+    assert [p["ticker"] for p in d["pontos"]] == ["AAA11", "BBB11"] and d["data_curva"] == "2026-10-22"
+    # curva de mais de 7 dias antes, ou só de depois da tela: nada no gráfico
+    for so in ("2026-10-14", "2026-10-23"):
+        d = deb.dispersao(telas, emis, {so: CURVA_DISP["2026-10-22"]})
+        assert d["pontos"] == [] and d["excluidos"] == 2 and d["data_curva"] is None, so
+    assert deb.dispersao(telas, emis, {"2026-10-15": CURVA_DISP["2026-10-22"]})["data_curva"] == "2026-10-15"   # 7 dias
     # sem nenhuma data nas telas: nada a desenhar
     d = deb.dispersao([_tela("XP", "AAA11", 4.0, 7.0, data=None)], [_emi("AAA11")], CURVA_DISP)
-    assert d == {"data": None, "pontos": [], "excluidos": 1}
+    assert d == {"data": None, "data_curva": None, "pontos": [], "excluidos": 1}
 
 
 def test_dispersao_todos_os_pontos_usam_a_curva_do_dia_da_tela():
@@ -317,8 +325,9 @@ def test_dispersao_todos_os_pontos_usam_a_curva_do_dia_da_tela():
     por = {p["ticker"]: p["spread"] for p in d["pontos"]}
     assert por["AAA11"] == por["BBB11"] == round(7.0 - _ntnb("2032-05-15", [("2030-08-15", 6.0), ("2035-05-15", 6.5)]), 4)
     d = deb.dispersao([_tela("XP", "BBB11", 3.0, 7.0, data="2026-10-20"), _tela("BTG", "AAA11", 4.0, 7.0, data="2026-10-22")],
-                      [_emi("AAA11"), _emi("BBB11")], antiga)       # a curva só existe num dia antigo: nada no gráfico
-    assert d["pontos"] == [] and d["excluidos"] == 2
+                      [_emi("AAA11"), _emi("BBB11")], antiga)       # a do dia 22 não saiu: a de 20/10 vale para todos
+    ref = round(7.0 - _ntnb("2032-05-15", [("2030-08-15", 3.0), ("2035-05-15", 3.5)]), 4)
+    assert {p["ticker"]: p["spread"] for p in d["pontos"]} == {"AAA11": ref, "BBB11": ref} and d["data_curva"] == "2026-10-20"
 
 
 def _arquivo_anbima(dia, ntnb):
@@ -335,7 +344,7 @@ def test_dispersao_no_bloco(tmp_path):
     (pub / anb.SUBPASTA / "ms261022.txt").write_bytes(_arquivo_anbima("20261022", [("20300815", "6,0000"), ("20350515", "6,5000")]))
     b = deb.montar(FIX, pub, EMISSORES, hoje="2026-10-22", manifesto=_Manifesto(_downloads()), snd=SND)
     disp = b["dispersao"]
-    assert set(disp) == {"data", "pontos", "excluidos"} and disp["data"] == "2026-10-22"
+    assert set(disp) == {"data", "data_curva", "pontos", "excluidos"} and disp["data"] == disp["data_curva"] == "2026-10-22"
     # TSTR11 (BTG e XP, duration 4,1, taxa 6,9, vence em 2032) entra; TSTR21 é prefixado e FERX99 é DI+: não são IPCA+;
     # FERX11 (IPCA+, 2040) vence além da curva e fica de fora, com data da tela de 21/10 (sem curva nesse dia)
     assert [p["ticker"] for p in disp["pontos"]] == ["TSTR11"] and disp["excluidos"] == 1
@@ -352,7 +361,23 @@ def test_dispersao_sem_curva_no_dia_das_telas_fica_vazia(bloco):
     """Sem curva no dia das telas (as fixtures só têm 01 e 02/10), todos os IPCA+ ficam de fora; nada de zero."""
     disp = bloco["dispersao"]
     assert disp["pontos"] == [] and disp["excluidos"] == 2 and disp["data"] == "2026-10-22"
+    assert disp["data_curva"] is None            # a última curva (02/10) é de mais de 7 dias antes da tela
     assert bloco["pendencias"]["dias_sem_curva"] == ["2026-10-05", "2026-10-22"]
+
+
+def test_dispersao_no_bloco_com_a_ultima_curva_antes_da_tela(tmp_path):
+    """Tela de 22/10 sem a curva do dia (ANBIMA publica à noite) e com a de 20/10: o gráfico usa a de 20/10, a fonte a
+    inclui e o dia da tela continua na curadoria, para a próxima rodada trazer a curva certa."""
+    pub = tmp_path / "publico"
+    shutil.copytree(PUBLICO, pub)
+    (pub / anb.SUBPASTA / "ms261020.txt").write_bytes(_arquivo_anbima("20261020", [("20300815", "6,0000"), ("20350515", "6,5000")]))
+    b = deb.montar(FIX, pub, EMISSORES, hoje="2026-10-22", manifesto=_Manifesto(_downloads()), snd=SND)
+    disp = b["dispersao"]
+    assert (disp["data"], disp["data_curva"]) == ("2026-10-22", "2026-10-20")
+    assert [p["ticker"] for p in disp["pontos"]] == ["TSTR11"]
+    curva = next(f for f in b["fonte"] if f["nome"].startswith("ANBIMA — Taxas indicativas"))
+    assert "20/10/2026" in curva["periodo"]
+    assert "2026-10-22" in b["pendencias"]["dias_sem_curva"]
 
 
 # ---------- agregados ----------

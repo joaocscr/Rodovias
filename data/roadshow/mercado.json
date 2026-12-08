@@ -1283,6 +1283,14 @@
      "desagio": 13.1
     }
    ]
+  },
+  {
+   "ano": 2026,
+   "lote": "BR-163/230/MT/PA - Otimização Rota Arco Norte",
+   "vencedor": "Conasa",
+   "desagio_vencedor": 0.01,
+   "outros": [],
+   "fora_do_roadshow": true
   }
  ],
  "concorrentes_desagio": [
@@ -1435,6 +1443,13 @@
    "ano": 2026,
    "n": 3,
    "desagio": 22.53
+  },
+  {
+   "leilao": "Otimização Rota Arco Norte (Via Brasil)",
+   "ano": 2026,
+   "n": 1,
+   "desagio": 0.01,
+   "fora_do_roadshow": true
   }
  ],
  "faixas_desagio": [

@@ -81,7 +81,9 @@ def test_pipeline_estadual_liga_concessao_estadual(blk, est):
 
 
 def test_federal_cobre_projetos_2026_2027(blk, conc):
-    alvo = {e["id"] for e in conc["entidades"] if e["estado"] in ("agendado2026", "projeto2027")}
+    # pelo estado do RoadShow: projeto leiloado depois da edição (Rota Arco Norte) continua na carteira 2026-2027
+    alvo = {e["id"] for e in conc["entidades"]
+            if e.get("estado_roadshow", e["estado"]) in ("agendado2026", "projeto2027")}
     assert len(alvo) == 15
     fed = {i["ent"] for i in blk["itens"] if i["esfera"] == "federal"}
     assert alvo <= fed
@@ -111,7 +113,7 @@ def test_estaduais_com_verificado_booleano_e_fonte_url(blk):
     # só notícia => não verificado; página oficial => verificado
     por_id = {i["id"]: i for i in est}
     assert por_id["rs-bloco-1"]["verificado"] is True
-    assert por_id["mg-quadrilatero"]["verificado"] is False
+    assert por_id["mg-quadrilatero"]["verificado"] is True       # Data Room do Governo de MG (projetos em estruturação)
     assert por_id["mg-lote10-noroeste"]["verificado"] is True     # revogação na Agência Minas (13/02/2026)
 
 
@@ -128,13 +130,15 @@ def test_status_revisados(blk):
     assert por_id["mg-lote8-vetor-norte"]["status"] == "suspenso"
     # contrato assinado em 29/09/2026 (extrato no DOU; camada de verificação)
     assert por_id["fed-rota-dos-sertoes"]["status"] == "contrato"
-    # audiência suspensa não é projeto suspenso
+    # audiência suspensa não é projeto suspenso (aviso da Sinfra-MT no DOE-MT de 14/07/2026)
     demais = por_id["mt-fase2-demais"]
-    assert demais["status"] == "consulta_publica" and "suspensa (imprensa)" in demais["obs"]
-    # a página oficial do RS não registra o leilão deserto: fonte é a imprensa e a página oficial vai em obs
+    assert demais["status"] == "consulta_publica" and demais["verificado"] is True
+    assert "SUSPENSA, por tempo indeterminado" in demais["obs"] and demais["km"] == 1607.24
+    # licitação deserta pelo termo de homologação da CELIC (03/06/2026); a página do programa, que não registra o
+    # resultado, vai em obs
     b2 = por_id["rs-bloco-2"]
-    assert b2["status"] == "cancelado" and b2["verificado"] is False
-    assert "portaltela.com" in b2["fonte_url"] and "https://parcerias.rs.gov.br/rodovias-649f2b1de5fe5" in b2["obs"]
+    assert b2["status"] == "cancelado" and b2["verificado"] is True
+    assert "compras.rs.gov.br" in b2["fonte_url"] and "https://parcerias.rs.gov.br/rodovias-649f2b1de5fe5" in b2["obs"]
 
 
 def test_fonte_data_sem_ferramental(blk):
@@ -184,7 +188,8 @@ def test_data_prevista_com_ent_segue_conc(blk, conc):
             continue
         e = E[i["ent"]]
         if i["status"] == "leiloado":
-            esperado = e["assinatura_aditivo"] or e["assinatura"]
+            esperado = e["assinatura_aditivo"] or (e["assinatura"] if not e["leilao"] or not e["assinatura"]
+                                                   or e["assinatura"] >= e["leilao"] else None)
         elif i["status"] == "contrato":
             esperado = e["assinatura"]
         else:
@@ -192,6 +197,16 @@ def test_data_prevista_com_ent_segue_conc(blk, conc):
         assert i["data_prevista"] == esperado, (i["id"], i["data_prevista"], esperado)
         n += 1
     assert n == 18
+
+
+def test_leiloado_sem_aditivo_nao_usa_assinatura_anterior_ao_leilao():
+    """Otimização leiloada sem termo aditivo assinado (Rota Arco Norte, 12/11/2026): a `assinatura` da camada é a do
+    contrato original (2022), anterior ao leilão, e não pode virar a assinatura prevista do item."""
+    otim = {"leilao": "2026-11-12", "assinatura": "2022-04-01", "assinatura_aditivo": None}
+    assert pipeline.data_da_entidade("leiloado", otim) is None
+    assert pipeline.data_da_entidade("leiloado", {**otim, "assinatura_aditivo": "2027-02-01"}) == "2027-02-01"
+    assert pipeline.data_da_entidade("leiloado", {"leilao": "2026-11-12", "assinatura": "2027-01-15"}) == "2027-01-15"
+    assert pipeline.data_da_entidade("contrato", otim) == "2022-04-01"
 
 
 def test_contrato_vigente_tem_data_de_assinatura(blk):

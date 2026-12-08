@@ -26,11 +26,11 @@
   "descricao": "Lista de municípios IBGE (localidades, nivelado)",
   "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios?view=nivelado",
   "arquivo": "data/raw/graos/malha/ibge_municipios.json",
-  "bytes": 2372050,
-  "sha256": "77bf68d9f5b1237522bcd28c39b8857725ebb25e913a5b13aa4a740ce67041b4",
+  "bytes": 2372053,
+  "sha256": "28df854e73f8664a78049fed4bd0ca281047cb69dff73ae7e3660812938feb98",
   "periodo": "2025 (5.571 municípios)",
   "licenca": "Dados abertos IBGE: uso livre com citação da fonte",
-  "acesso": "2026-10-20"
+  "acesso": "2026-12-07"
  },
  {
   "dominio": "agro",

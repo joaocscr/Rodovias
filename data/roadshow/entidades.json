@@ -1098,7 +1098,7 @@
    }
   ],
   "desagio": null,
-  "status_texto": "Contrato vigente; otimização contratual (Rota Arco Norte) com edital publicado, leilão agendado para 12/11/2026 (p33, p117). Leilão de 2021 (p13).",
+  "status_texto": "Contrato vigente; otimização contratual (Rota Arco Norte) leiloada em 12/11/2026, com a Conasa mantendo o controle (ata da ANTT; no RoadShow, edital publicado e leilão agendado, p33, p117). Leilão de 2021 (p13).",
   "atualizado_em": null,
   "ficha": null,
   "cronograma": [],
@@ -3682,7 +3682,8 @@
    "Sinop/MT",
    "Miritituba/PA"
   ],
-  "estado": "agendado2026",
+  "estado": "programa",
+  "estado_roadshow": "agendado2026",
   "ano_programa": 2026,
   "tipo": "otimizacao",
   "estruturador": "Otimização",
@@ -3704,7 +3705,7 @@
   "participantes": null,
   "participantes_lista": null,
   "desagio": null,
-  "status_texto": "Leilão agendado para 12/11/2026 (p109, p117). Otimização contratual do contrato de concessão da BR-163/MT/PA (Via Brasil); na p33, \"Edital publicado\".",
+  "status_texto": "Leilão realizado em 12/11/2026 (ata da ANTT): proposta única da Conasa Infraestrutura S.A., atual controladora da Via Brasil, com desconto de 0,01% sobre a Tarifa Básica de Pedágio; qualificação confirmada em 26/11/2026. No RoadShow, leilão agendado para 12/11/2026 (p109, p117). Otimização contratual do contrato de concessão da BR-163/MT/PA (Via Brasil); na p33, \"Edital publicado\".",
   "atualizado_em": "2026-07-17",
   "ficha": {
    "trecho_inicio": "Sinop/MT",

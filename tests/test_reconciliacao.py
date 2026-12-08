@@ -149,8 +149,14 @@ def contratos():
     return [x for x in ENTIDADES if x.get("linha_p5")]
 
 
+def estado_rs(x):
+    """Estado como o RoadShow imprime. Concessão cujo leilão aconteceu depois da edição (README, roteiro 3) muda o
+    `estado` e guarda o impresso em `estado_roadshow`, para a conta seguir comparando com os totais impressos."""
+    return x.get("estado_roadshow", x["estado"])
+
+
 def leiloes_realizados():
-    return [x for x in ENTIDADES if x["estado"] == "programa"]
+    return [x for x in ENTIDADES if estado_rs(x) == "programa"]
 
 
 def do_ano(ano):
@@ -342,7 +348,7 @@ def test_programa_mercado_transcrito_confere_com_p125(ano):
 def test_programa_realizado_parcial():
     d = DECL["programa_por_ano"]["realizado_parcial"]
     ano = d["ano"]
-    ents = [x for x in do_ano(ano) if x["estado"] == "programa"]
+    ents = [x for x in do_ano(ano) if estado_rs(x) == "programa"]
     assert len(ents) == d["leiloes"]["valor"]
     for campo in ("km", "capex", "opex", "capex_opex"):
         r = soma(ents, campo)

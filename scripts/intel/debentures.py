@@ -25,7 +25,8 @@ sabidamente de outro setor fica fora e vai para `pendencias` (relatório de cura
 e dia sem curva (também o das telas, de que depende a dispersão).
 
 `dispersao`: um ponto por papel IPCA+ do universo, com a duration (anos, como as telas publicam) e a taxa indicativa da
-ANBIMA da tela BTG (da XP, se a BTG não traz) e o spread sobre a curva do dia da tela; ver `dispersao`.
+ANBIMA da tela BTG (da XP, se a BTG não traz) e o spread sobre a curva do dia da tela (ou a última publicada até 7 dias
+antes, enquanto a do dia não sai); ver `dispersao`.
 
 Troca das planilhas pela API interna
   O formato das planilhas fica só em debentures_planilhas.py (`planilhas`, `ler_telas`, `ler_negocios`), cujo início
@@ -303,6 +304,21 @@ def _emissoes(telas, classe, cadastro=None):
 
 # ---------- dispersão spread × duration ----------
 
+CURVA_ATE_DIAS = 7   # a curva da dispersão pode ser de até 7 dias corridos antes da tela (fim de semana e feriado)
+
+
+def _curva_da_tela(dia, curvas):
+    """(dia da curva, curva) para a dispersão: a do dia da tela; sem ela (a ANBIMA publica à noite), a última publicada até
+    CURVA_ATE_DIAS dias corridos antes; sem nenhuma, (None, [])."""
+    if not dia:
+        return None, []
+    if curva_ntnb(dia, curvas):
+        return dia, curva_ntnb(dia, curvas)
+    limite = (dt.date.fromisoformat(dia) - dt.timedelta(days=CURVA_ATE_DIAS)).isoformat()
+    antes = [d for d in curvas if limite <= d < dia and curvas[d]]
+    return (max(antes), curva_ntnb(max(antes), curvas)) if antes else (None, [])
+
+
 def _dispersao(telas, emissoes, curvas):
     """(bloco, dias com curva, dias sem curva); ver `dispersao`. Os dias são os da curva consultada por papel com duration
     e taxa, para o bloco dizer de que dia vieram os spreads e a curadoria saber o que falta baixar."""
@@ -312,6 +328,7 @@ def _dispersao(telas, emissoes, curvas):
     do_btg = [t["data"] for t in telas if t["origem"] == "BTG" and t["data"]]
     dia = max(do_btg or [t["data"] for t in telas if t["data"]], default=None)    # o dia da tela BTG; sem ela, o da XP
     pontos, excluidos, com_curva, sem_curva = [], 0, set(), set()
+    dia_curva, curva = _curva_da_tela(dia, curvas)    # todos os pontos usam a mesma curva (a XP traz só a hora)
     for e in emissoes:
         if e["indexador"] != "IPCA+":
             continue
@@ -322,8 +339,10 @@ def _dispersao(telas, emissoes, curvas):
         if not duracao or taxa is None or not plausivel(taxa, "IPCA+") or not dia:
             excluidos += 1
             continue
-        curva = curva_ntnb(dia, curvas)    # todos os pontos usam a curva do dia da tela (a XP traz só a hora)
-        (com_curva if curva else sem_curva).add(dia)
+        if dia_curva:
+            com_curva.add(dia_curva)
+        if dia_curva != dia:    # sem a curva do próprio dia, ele segue na curadoria até a ANBIMA publicá-la
+            sem_curva.add(dia)
         s = spread(taxa, e["vencimento"], curva, "IPCA+")
         if s is None:
             excluidos += 1
@@ -331,16 +350,17 @@ def _dispersao(telas, emissoes, curvas):
         pontos.append({"ticker": e["ticker"], "emissor": e["emissor"], "subsetor": e["subsetor"],
                        "duration_anos": _r(duracao, 4), "taxa_indicativa": _r(taxa, 4), "spread": _r(s, 4)})
     pontos.sort(key=lambda p: (p["emissor"], p["ticker"]))
-    return {"data": dia, "pontos": pontos, "excluidos": excluidos}, com_curva, sem_curva
+    return {"data": dia, "data_curva": dia_curva, "pontos": pontos, "excluidos": excluidos}, com_curva, sem_curva
 
 
 def dispersao(telas, emissoes, curvas):
-    """Bloco `dispersao` do gráfico spread × duration: {data, pontos: [{ticker, emissor, subsetor, duration_anos,
+    """Bloco `dispersao` do gráfico spread × duration: {data, data_curva, pontos: [{ticker, emissor, subsetor, duration_anos,
     taxa_indicativa, spread}], excluidos}. `telas`: de `ler_telas`; `emissoes`: as do universo (`_emissoes`); `curvas`: de
     `curva_anbima.curvas`. Entram só os papéis IPCA+. Duration (anos, como a tela publica) e taxa indicativa ANBIMA vêm da
     tela BTG e, quando ela não os traz, da XP. O spread é a taxa menos a NTN-B interpolada pelo vencimento, na curva do dia
-    da tela (`data`: o da tela BTG, a mais recente). Papel IPCA+ sem duration, sem taxa, sem curva no dia ou com vencimento
-    fora da curva não vira ponto e conta em `excluidos`; papel de outro indexador nem entra na conta."""
+    da tela (`data`: o da tela BTG, a mais recente) ou, enquanto a ANBIMA não a publica, na última publicada até
+    CURVA_ATE_DIAS dias antes (`data_curva`: o dia da curva usada; None sem curva). Papel IPCA+ sem duration, sem taxa, sem
+    curva ou com vencimento fora da curva não vira ponto e conta em `excluidos`; papel de outro indexador nem entra na conta."""
     return _dispersao(telas, emissoes, curvas)[0]
 
 

@@ -191,9 +191,11 @@ def item_de_linha(r, ents, n_estudos, ents_est=frozenset()):
 
 def data_da_entidade(status, e):
     """Data do item ligado à entidade federal `e`: assinatura (prevista no leiloado, com o termo aditivo da otimização;
-    efetiva no contrato) ou leilão (demais status)."""
+    efetiva no contrato) ou leilão (demais status). Na otimização sem termo aditivo assinado, a `assinatura` é a do
+    contrato original, anterior ao leilão: não é a prevista, e o item fica sem data."""
     if status == "leiloado":
-        return e.get("assinatura_aditivo") or e.get("assinatura")
+        a, leilao = e.get("assinatura"), e.get("leilao")
+        return e.get("assinatura_aditivo") or (None if a and leilao and a < leilao else a)
     if status == "contrato":
         return e.get("assinatura")
     return e.get("leilao")

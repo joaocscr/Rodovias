@@ -179,15 +179,19 @@ def rota_frete(origem, destino, atribuicao, mun):
     - destino que é a junção de dois municípios da UF ("RIBEIRÃO PRETO SANTOS (SP)"): a origem da linha (sem "(UF)" no
       PDF) colou no destino; origem = 1º município, destino = 2º, atribuição 'ok' (a origem está na própria linha);
     - destino com o nome do município de origem e uma UF onde esse município não existe ("RIO VERDE (RO) - PLATAFORMA
-      FERROVIÁRIA" sob "RIO VERDE (GO)"): vale a UF da origem."""
+      FERROVIÁRIA" sob "RIO VERDE (GO)"): vale a UF da origem;
+    - destino sem "(UF)" ("PORTO FRANCO" sob "GRAJAÚ (MA)"): vale a UF da origem se o município existe nela; se não,
+      o destino fica sem UF (e a rota fica de fora em build_fretes)."""
     nome, uf = split_uf(destino)
     base = nome.split(" - ")[0]
     k = norm_nome(base)
+    nome_o, uf_o = split_uf(origem)
+    if uf is None and uf_o and (k, uf_o) in mun:
+        return origem, f"{destino.strip()} ({uf_o})", atribuicao
     if uf and nome_colado(k, uf, mun):
         for i in range(3, len(k) - 2):
             if (k[:i], uf) in mun and (k[i:], uf) in mun:
                 return f"{mun[(k[:i], uf)][0]} ({uf})", f"{mun[(k[i:], uf)][0]} ({uf})", "ok"
-    nome_o, uf_o = split_uf(origem)
     if uf and uf_o and uf != uf_o and (k, uf) not in mun and (k, uf_o) in mun and k == norm_nome(nome_o.split(" - ")[0]):
         return origem, re.sub(rf"\({uf}\)", f"({uf_o})", destino, count=1), atribuicao
     return origem, destino, atribuicao
@@ -309,7 +313,7 @@ def build_exportacao():
 
 def _num_br(s):
     s = (s or "").strip()
-    if s in ("", "SI", "-"):
+    if s in ("", "SI", "SC", "-"):
         return None
     return float(s.replace(".", "").replace(",", "."))
 
@@ -384,6 +388,30 @@ def boletim_local(raw=RAW):
     return {"ano": ano, "mes": mes, "pdf": Path(raw) / pdf, "csv": Path(raw) / csv_, "rotulo": f"{MESES[mes - 1]}/{ano}"}
 
 
+def fretes_do_mes(linhas):
+    """(mês de referência, linhas desse mês, [(tabela, mês)] das tabelas de mês anterior). O mês é o mais recente
+    entre as tabelas (o boletim de nov/2026 traz o Piauí um mês atrás das demais); as de outro mês ficam de fora,
+    para o painel não misturar meses."""
+    def chave(m):
+        mm, aa = m.lower().split("/")
+        return int(aa), MESES.index(mm)
+    meses = {r["mes3"].lower() for r in linhas}
+    mes = max(meses, key=chave)
+    do_mes = [r for r in linhas if r["mes3"].lower() == mes]
+    fora = sorted({(r["tabela"], r["mes3"].lower()) for r in linhas if r["mes3"].lower() != mes})
+    return mes, do_mes, fora
+
+
+def _fretes_fora():
+    """Tabelas do boletim em disco que ficaram de fora por trazerem mês anterior ao das demais."""
+    b = boletim_local()
+    if b is None or not b["csv"].exists():
+        return []
+    with open(b["csv"], encoding="utf-8", newline="") as f:
+        linhas = list(csv.DictReader(f))
+    return fretes_do_mes(linhas)[2] if linhas else []
+
+
 def build_fretes():
     b = boletim_local()
     if b is None:
@@ -409,21 +437,25 @@ def build_fretes():
         k = SEDE_ALIAS.get(k, k)
         return k[0], (mun[k][1] if k in mun else None)
 
-    linhas, meses = [], set()
+    linhas = []
     with open(b["csv"], encoding="utf-8", newline="") as f:
-        for r in csv.DictReader(f):
-            meses.add(r["mes3"])
-            origem, destino, atrib = rota_frete(r["origem"], r["destino"], r["atribuicao_origem"], mun)
-            o, uo = lugar(origem)
-            de, ud = lugar(destino)
-            km = int(r["km"]) if r["km"].strip().isdigit() else None
-            (no, co), (nd, cd) = sede(origem), sede(destino)
-            reta = distancia_reta(co, cd) if co and cd else None
-            if any(nome_colado(n, u, mun) for n, u in ((no, uo), (nd, ud))):
-                atrib = "aprox"
-            qual = qualidade_frete(atrib, km_suspeito(km, reta, mesma=no == nd))
-            linhas.append([o, uo, de, ud, km, _num_br(r["rs_t_mes3"]), qual])
-    (mes,) = meses
+        mes, do_mes, fora = fretes_do_mes(list(csv.DictReader(f)))
+    for tabela, m in fora:
+        print(f"AVISO: CONAB, tabela de fretes de {tabela} traz {m}, e não {mes}: fica de fora", file=sys.stderr)
+    for r in do_mes:
+        origem, destino, atrib = rota_frete(r["origem"], r["destino"], r["atribuicao_origem"], mun)
+        if split_uf(destino)[1] is None or split_uf(origem)[1] is None:
+            print(f"AVISO: CONAB, rota de frete sem UF fica de fora: {origem} → {destino} ({r['tabela']})", file=sys.stderr)
+            continue
+        o, uo = lugar(origem)
+        de, ud = lugar(destino)
+        km = int(r["km"]) if r["km"].strip().isdigit() else None
+        (no, co), (nd, cd) = sede(origem), sede(destino)
+        reta = distancia_reta(co, cd) if co and cd else None
+        if any(nome_colado(n, u, mun) for n, u in ((no, uo), (nd, ud))):
+            atrib = "aprox"
+        qual = qualidade_frete(atrib, km_suspeito(km, reta, mesma=no == nd))
+        linhas.append([o, uo, de, ud, km, _num_br(r["rs_t_mes3"]), qual])
     mm, aa = mes.split("/")
     assert mm in MESES
     return {"mes": f"{mm}/20{aa}", "campos": ["origem", "uf_o", "destino", "uf_d", "km", "rs_t", "qualidade"],
@@ -475,9 +507,15 @@ def fontes():
           "aproximada, a rota foi atribuída por proximidade, porque o boletim traz a origem numa célula mesclada. "
           "Distância suspeita: a distância do boletim é menor que 0,9 vez ou maior que 3 vezes a linha reta entre "
           "as sedes dos municípios (ou origem e destino são o mesmo município); nessas rotas o R$/t·km não é "
-          "calculado."),
+          "calculado. Os fretes de café, cotados em R$ por saca, ficam de fora." + _nota_fretes_fora()),
     ]
     return fonte
+
+
+def _nota_fretes_fora():
+    fora = [f"{t} ({m.split('/')[0]}/20{m.split('/')[1]})" for t, m in _fretes_fora()]
+    return (" Ficaram de fora, por trazerem um mês anterior ao das demais, as tabelas de: " + ", ".join(fora) + "."
+            if fora else "")
 
 
 # parte do bloco → (função que a gera, começos dos nomes das fontes dela)
@@ -604,14 +642,15 @@ def extrair_fretes(pdf_path, out_csv):
     centralizada na vertical: as linhas são atribuídas às origens resolvendo grupos contíguos cujo centro coincide
     com a posição do texto da origem; sem solução exata, origem mais próxima e `aprox`."""
     import pdfplumber
-    num = r"(\d{1,3}(?:\.\d{3})*,\d{2}|SI|-)"
+    num = r"(\d{1,3}(?:\.\d{3})*,\d{1,2}|SI|SC|-)"  # uma casa a partir do boletim de nov/2026; SC: sem cotação
     pct = r"(-?\d+(?:,\d+)?%|-|SI)"
-    row_rx = re.compile(r"^(?:\d{1,2}\s+)?(.*?)\s+(\d{1,5})\s+" + num + r"\s+" + num + r"\s+" + num +
-                        r"(?:\s+" + pct + r")?(?:\s+" + pct + r")?\s*$")
+    # km com separador de milhar a partir do boletim de nov/2026 ("1.961"); sai sem o ponto
+    row_rx = re.compile(r"^(?:\d{1,2}\s+)?(.*?)\s+(\d{1,3}(?:\.\d{3})+|\d{1,5})\s+" + num + r"\s+" + num + r"\s+" + num +
+                        r"(?:\s+" + pct + r")?(?:\s+" + pct + r")?(?:\s+(\d{1,3}))?\s*$")  # nov/2026: nº da página no fim
     uf_rx = re.compile(r"\([A-Z]{2}\)")
     orig_rx = re.compile(r"^(?:\d{1,2}\s+)?([A-ZÀ-Ü][A-ZÀ-Ü\s'\.-]+\([A-Z]{2}\))\s*$")
     rows_out = []
-    state = {"tabela": "", "hdr": ("", "", ""), "last": None}
+    state = {"tabela": "", "hdr": ("", "", ""), "last": None, "unidade": "tonelada"}
 
     def flush(seg):
         rows = [x for x in seg if x[0] == "row"]
@@ -653,6 +692,8 @@ def extrair_fretes(pdf_path, out_csv):
             flag = "ok"
         if centers:
             state["last"] = centers[-1][0]
+        if state["unidade"] != "tonelada":  # o painel é em R$/t: subtabela em R$/saca (café de MG) fica de fora
+            return
         for i, r in enumerate(rows):
             rows_out.append([r[4], state["tabela"], *state["hdr"], assign[i] or state["last"], r[1], *r[2], flag])
 
@@ -664,10 +705,17 @@ def extrair_fretes(pdf_path, out_csv):
                 mt = re.search(r"Preços de fretes praticados (?:em|no|na|nos) ([A-Za-zÀ-ü ]+)", line)
                 if mt:
                     state["tabela"] = re.sub(r"\s+\d+$", "", mt.group(1).strip())
-                    state["last"] = None
+                    state["last"], state["unidade"] = None, "tonelada"
+                mu = re.search(r"R\$\s*/\s*(tonelada|saca)", line)
+                if mu:
+                    if in_tab and seg:  # subtabela no meio da página: grava a anterior com a unidade dela
+                        flush(seg)
+                    seg, state["unidade"] = [], mu.group(1)
                 h = re.search(r"KM\s+(\w{3}/\d{2})\s+(\w{3}/\d{2})\s+(\w{3}/\d{2})", line)
                 if h:
-                    state["hdr"], in_tab, seg = h.groups(), True, []
+                    if in_tab and seg:
+                        flush(seg)
+                    state["hdr"], in_tab, seg = tuple(x.lower() for x in h.groups()), True, []
                     continue
                 if line.startswith("FONTE") or line.startswith("Nota"):
                     if in_tab:
@@ -676,7 +724,12 @@ def extrair_fretes(pdf_path, out_csv):
                     in_tab = False
                     continue
                 mr = row_rx.match(line)
-                if mr and uf_rx.search(mr.group(1)):
+                if mr and mr.group(8) and int(mr.group(8)) != pi + 1:
+                    mr = None  # número solto no fim que não é o da página: não é linha de tabela
+                # destino sem "(UF)" ("PORTO FRANCO 156 …", MA em nov/2026): só dentro da tabela e só em maiúsculas;
+                # a UF vem depois da origem (rota_frete)
+                sem_uf = bool(mr) and in_tab and bool(re.fullmatch(r"[A-ZÀ-Ü][A-ZÀ-Ü\s'\.-]+", mr.group(1)))
+                if mr and (uf_rx.search(mr.group(1)) or sem_uf):
                     label = mr.group(1)
                     ufs = list(uf_rx.finditer(label))
                     origin = None
@@ -684,7 +737,8 @@ def extrair_fretes(pdf_path, out_csv):
                         origin, dest = label[:ufs[0].end()].strip(), label[ufs[0].end():].strip()
                     else:
                         dest = label.strip()
-                    seg.append(("row", dest, mr.groups()[1:], origin, pi + 1))
+                    vals = (mr.group(2).replace(".", ""), *mr.groups()[2:7])
+                    seg.append(("row", dest, vals, origin, pi + 1))
                     in_tab = True
                     continue
                 mo = orig_rx.match(line)

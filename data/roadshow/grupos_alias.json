@@ -377,6 +377,16 @@
       ]
     },
     {
+      "nome": "Conasa",
+      "grupo": "Conasa",
+      "motivo": "mesmo nome"
+    },
+    {
+      "nome": "Conasa Infraestrutura S.A.",
+      "grupo": "Conasa",
+      "motivo": "razão social do grupo"
+    },
+    {
       "nome": "Consórcio Via Capital",
       "grupo": "Consórcio Via Capital",
       "motivo": "mesmo nome"

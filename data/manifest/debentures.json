@@ -2,14 +2,14 @@
  {
   "dominio": "debentures",
   "descricao": "Banco Central, SGS série 432 (Selic meta)",
-  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=18/09/2026&dataFinal=17/11/2026",
+  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=09/10/2026&dataFinal=08/12/2026",
   "arquivo": "data/raw/debentures/publico/sgs_432.json",
   "bytes": 2319,
-  "sha256": "9aca90023c03e50dcbe2e3e14c48a42146220e37c3233bc5ffbc83c8ccacb95e",
+  "sha256": "687eaef91afd571a55ce6494a81ea409e51a75ee0b1e5dedbf93283668aca4c6",
   "periodo": "",
   "licenca": "Dados abertos do Banco Central do Brasil",
-  "acesso": "2026-11-17",
-  "baixado": "2026-11-17"
+  "acesso": "2026-12-08",
+  "baixado": "2026-12-08"
  },
  {
   "dominio": "debentures",
@@ -17,11 +17,11 @@
   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados/ultimos/20?formato=json",
   "arquivo": "data/raw/debentures/publico/sgs_12.json",
   "bytes": 821,
-  "sha256": "ef1498dc1cb54ea5656874352958963ab078a65995d2add1b2d16e57eec618ed",
+  "sha256": "c35fdff231b4bed78e62e5ad342cb14e8706dd3206883f05a4bb50a8c74a427c",
   "periodo": "",
   "licenca": "Dados abertos do Banco Central do Brasil",
-  "acesso": "2026-11-17",
-  "baixado": "2026-11-17"
+  "acesso": "2026-12-07",
+  "baixado": "2026-12-08"
  },
  {
   "dominio": "debentures",
@@ -33,7 +33,7 @@
   "periodo": "",
   "licenca": "Dados abertos do Banco Central do Brasil",
   "acesso": "2026-11-17",
-  "baixado": "2026-11-17"
+  "baixado": "2026-12-08"
  },
  {
   "dominio": "debentures",
@@ -41,45 +41,45 @@
   "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24top=20&%24filter=Indicador%20eq%20'IPCA'%20and%20Suavizada%20eq%20'S'%20and%20baseCalculo%20eq%200&%24orderby=Data%20desc&%24format=json",
   "arquivo": "data/raw/debentures/publico/focus_ipca12m.json",
   "bytes": 3829,
-  "sha256": "8868d0e5e4e11d6784addd0c2a10bebdb00fc3a047156158bb7edf26f16f4773",
+  "sha256": "d0899939f877b06df8e15946c805845ad4184ad146ab8e10d87c63633c8cec15",
   "periodo": "",
   "licenca": "Dados abertos do Banco Central do Brasil",
-  "acesso": "2026-11-17",
-  "baixado": "2026-11-17"
+  "acesso": "2026-12-07",
+  "baixado": "2026-12-08"
  },
  {
   "dominio": "debentures",
   "descricao": "ANBIMA, cadastro de debêntures (SND): características das debêntures públicas",
   "url": "https://www.debentures.com.br/exploreosnd/consultaadados/emissoesdedebentures/caracteristicas_e.asp?tip_deb=publicas&op_exc=False",
   "arquivo": "data/raw/debentures/publico/snd_caracteristicas.txt",
-  "bytes": 2886623,
-  "sha256": "7d9831867768faee26cf0ee0dc811878629e0c803b9792b564010d403b9586b2",
+  "bytes": 2903572,
+  "sha256": "c77ad8369525eac1838e03490f8c366b61864f2303226cbe46ec10ad7af17233",
   "periodo": "",
   "licenca": "Consulta pública do SND (debentures.com.br, ANBIMA); a página não declara licença de reuso",
-  "acesso": "2026-11-17",
-  "baixado": "2026-11-17"
+  "acesso": "2026-12-08",
+  "baixado": "2026-12-08"
  },
  {
   "dominio": "debentures",
   "descricao": "Planilha de debêntures das corretoras, fornecida ao projeto",
   "url": "",
-  "arquivo": "data/raw/debentures/Tela_XP_e_BTG_-_Deb_Isentas_16.11.xlsx",
-  "bytes": 248565,
-  "sha256": "1c1320ddf522b7fe2e00ec6eb217ad53973bfa6de533885fc767440fefb7a837",
+  "arquivo": "data/raw/debentures/Tela XP e BTG - Deb Isentas 07.12.xlsx",
+  "bytes": 263550,
+  "sha256": "de95143200317cafa110dea204f3b345e20a3453eef7b2eebbc40097beee7e03",
   "periodo": "",
   "licenca": "Dados de corretora, fornecidos ao projeto; uso restrito",
-  "acesso": "2026-11-17"
+  "acesso": "2026-12-07"
  },
  {
   "dominio": "debentures",
   "descricao": "Planilha de debêntures das corretoras, fornecida ao projeto",
   "url": "",
-  "arquivo": "data/raw/debentures/TradesDeMercado_01.10_-_13.11.xlsx",
-  "bytes": 759240,
-  "sha256": "810674e938eea3385317ae1b9269cceffa2c12fe24879ec5d8adf7fca174bdbe",
+  "arquivo": "data/raw/debentures/TradesDeMercado 01.10 - 04.12.xlsx",
+  "bytes": 1141013,
+  "sha256": "29f2b71203fceba62f13354a48dd865442d3f56ecdd0a5da93f021a0b3e8b9c5",
   "periodo": "",
   "licenca": "Dados de corretora, fornecidos ao projeto; uso restrito",
-  "acesso": "2026-11-17"
+  "acesso": "2026-12-07"
  },
  {
   "dominio": "debentures",
@@ -223,5 +223,82 @@
   "periodo": "16/11/2026",
   "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
   "acesso": "2026-11-17"
+ },
+ {
+  "dominio": "debentures",
+  "descricao": "ANBIMA, taxas indicativas dos títulos públicos de 27/11/2026 (NTN-B)",
+  "url": "https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261127.txt",
+  "arquivo": "data/raw/debentures/publico/anbima_ms/ms261127.txt",
+  "bytes": 6720,
+  "sha256": "72773804d99a5ffe1c7ae09ffec3269afac6bba3b9107c94f00189788f44682b",
+  "periodo": "27/11/2026",
+  "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+  "acesso": "2026-12-07"
+ },
+ {
+  "dominio": "debentures",
+  "descricao": "ANBIMA, taxas indicativas dos títulos públicos de 30/11/2026 (NTN-B)",
+  "url": "https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261130.txt",
+  "arquivo": "data/raw/debentures/publico/anbima_ms/ms261130.txt",
+  "bytes": 6742,
+  "sha256": "413ba15f01e069facaead45d02f604ad9a13729fb46f50bd77992b0213bcee41",
+  "periodo": "30/11/2026",
+  "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+  "acesso": "2026-12-07"
+ },
+ {
+  "dominio": "debentures",
+  "descricao": "ANBIMA, taxas indicativas dos títulos públicos de 01/12/2026 (NTN-B)",
+  "url": "https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261201.txt",
+  "arquivo": "data/raw/debentures/publico/anbima_ms/ms261201.txt",
+  "bytes": 6702,
+  "sha256": "2a3ef3368c15340e188545a16f3b482575e2b85cb62479847b3b248f4a8af4e8",
+  "periodo": "01/12/2026",
+  "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+  "acesso": "2026-12-07"
+ },
+ {
+  "dominio": "debentures",
+  "descricao": "ANBIMA, taxas indicativas dos títulos públicos de 02/12/2026 (NTN-B)",
+  "url": "https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261202.txt",
+  "arquivo": "data/raw/debentures/publico/anbima_ms/ms261202.txt",
+  "bytes": 6763,
+  "sha256": "9dacaa2d13e47901544e7b487dc9ef833e8490356049ca0011617117b1296974",
+  "periodo": "02/12/2026",
+  "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+  "acesso": "2026-12-07"
+ },
+ {
+  "dominio": "debentures",
+  "descricao": "ANBIMA, taxas indicativas dos títulos públicos de 03/12/2026 (NTN-B)",
+  "url": "https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261203.txt",
+  "arquivo": "data/raw/debentures/publico/anbima_ms/ms261203.txt",
+  "bytes": 6704,
+  "sha256": "3b57bfa07a0fd797d6bf639b6a9bdc91b9280d5d1b4f4b6d64a698fe48410f72",
+  "periodo": "03/12/2026",
+  "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+  "acesso": "2026-12-07"
+ },
+ {
+  "dominio": "debentures",
+  "descricao": "ANBIMA, taxas indicativas dos títulos públicos de 04/12/2026 (NTN-B)",
+  "url": "https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261204.txt",
+  "arquivo": "data/raw/debentures/publico/anbima_ms/ms261204.txt",
+  "bytes": 6697,
+  "sha256": "774bdb8afa8092dfa4b05c2921cb637da0d5f8d8fa00244a5a43555bb9a089fe",
+  "periodo": "04/12/2026",
+  "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+  "acesso": "2026-12-07"
+ },
+ {
+  "dominio": "debentures",
+  "descricao": "ANBIMA, taxas indicativas dos títulos públicos de 07/12/2026 (NTN-B)",
+  "url": "https://www.anbima.com.br/informacoes/merc-sec/arqs/ms261207.txt",
+  "arquivo": "data/raw/debentures/publico/anbima_ms/ms261207.txt",
+  "bytes": 6672,
+  "sha256": "b47666e33396efaf693d78b3c095ab4b6031e7c16ec11262b3d6ea52417b666b",
+  "periodo": "07/12/2026",
+  "licenca": "Consulta pública do site da ANBIMA; a página não declara licença de reuso",
+  "acesso": "2026-12-08"
  }
 ]
